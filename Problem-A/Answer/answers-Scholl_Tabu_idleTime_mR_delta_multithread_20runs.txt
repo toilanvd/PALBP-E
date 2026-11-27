@@ -1,0 +1,3273 @@
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 1]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.722s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 1]  
+Optimal idleTime = 4.500 (R = 17.500, avgRj = 17.091)
+11 workstations
+Workstation 1: 1 2 7 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.500)
+Workstation 2: 3 9 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.500)
+Workstation 3: 4 5 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.500)
+Workstation 4: 6 8 13 -- W: 2, S: 1, T: 35.000, Rj: 17.500 (idle: 0.000)
+Workstation 5: 10 14 16 -- W: 1, S: 2, T: 17.000, Rj: 17.000 (idle: 0.500)
+Workstation 6: 11 17 -- W: 2, S: 1, T: 35.000, Rj: 17.500 (idle: 0.000)
+Workstation 7: 12 15 19 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.500)
+Workstation 8: 18 20 26 -- W: 2, S: 1, T: 35.000, Rj: 17.500 (idle: 0.000)
+Workstation 9: 21 22 23 -- W: 2, S: 2, T: 35.000, Rj: 17.500 (idle: 0.000)
+Workstation 10: 24 25 29 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 1.500)
+Workstation 11: 27 28 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.500)
+19 workers, 14 saved
+Wall time : 11.137s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 1]  
+Optimal idleTime = 18.167 (R = 22.000, avgRj = 20.486)
+12 workstations
+Workstation 1: 1 2 12 -- W: 3, S: 2, T: 62.000, Rj: 20.667 (idle: 1.333)
+Workstation 2: 3 8 10 -- W: 2, S: 2, T: 40.000, Rj: 20.000 (idle: 2.000)
+Workstation 3: 4 16 17 -- W: 3, S: 1, T: 53.000, Rj: 17.667 (idle: 4.333)
+Workstation 4: 5 6 7 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 5: 9 14 15 -- W: 2, S: 1, T: 43.000, Rj: 21.500 (idle: 0.500)
+Workstation 6: 11 24 27 -- W: 3, S: 2, T: 51.000, Rj: 17.000 (idle: 5.000)
+Workstation 7: 13 18 19 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 0.000)
+Workstation 8: 20 21 30 -- W: 2, S: 2, T: 40.000, Rj: 20.000 (idle: 2.000)
+Workstation 9: 22 25 26 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 2.000)
+Workstation 10: 23 31 32 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 11: 28 29 -- W: 2, S: 1, T: 42.000, Rj: 21.000 (idle: 1.000)
+Workstation 12: 33 34 35 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 0.000)
+24 workers, 21 saved
+Wall time : 14.706s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 1]  
+Optimal idleTime = 7.500 (R = 58.000, avgRj = 57.250)
+10 workstations
+Workstation 1: 1 8 9 -- W: 3, S: 2, T: 163.000, Rj: 54.333 (idle: 3.667)
+Workstation 2: 2 13 15 -- W: 3, S: 2, T: 172.000, Rj: 57.333 (idle: 0.667)
+Workstation 3: 3 7 18 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 4: 4 14 -- W: 1, S: 1, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 5: 5 16 25 -- W: 2, S: 2, T: 116.000, Rj: 58.000 (idle: 0.000)
+Workstation 6: 6 20 24 -- W: 2, S: 2, T: 115.000, Rj: 57.500 (idle: 0.500)
+Workstation 7: 10 23 27 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 8: 11 12 21 -- W: 1, S: 2, T: 57.000, Rj: 57.000 (idle: 1.000)
+Workstation 9: 17 28 -- W: 3, S: 1, T: 169.000, Rj: 56.333 (idle: 1.667)
+Workstation 10: 19 22 26 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+18 workers, 18 saved
+Wall time : 12.243s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 1]  
+Optimal idleTime = 0.333 (R = 4.667, avgRj = 4.583)
+4 workstations
+Workstation 1: 1 4 5 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 2: 2 3 6 -- W: 2, S: 2, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 3: 7 8 9 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 4: 10 11 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+10 workers, 7 saved
+Wall time : 3.962s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 1]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 3.359s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 1]  
+Optimal idleTime = 435.333 (R = 480.000, avgRj = 446.513)
+13 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 1, T: 1330.000, Rj: 443.333 (idle: 36.667)
+Workstation 2: 2 6 -- W: 1, S: 1, T: 472.000, Rj: 472.000 (idle: 8.000)
+Workstation 3: 4 -- W: 3, S: 0, T: 1400.000, Rj: 466.667 (idle: 13.333)
+Workstation 4: 7 13 14 -- W: 2, S: 2, T: 960.000, Rj: 480.000 (idle: 0.000)
+Workstation 5: 8 10 15 -- W: 3, S: 1, T: 1426.000, Rj: 475.333 (idle: 4.667)
+Workstation 6: 9 11 12 -- W: 3, S: 1, T: 1316.000, Rj: 438.667 (idle: 41.333)
+Workstation 7: 16 18 -- W: 3, S: 1, T: 1372.000, Rj: 457.333 (idle: 22.667)
+Workstation 8: 17 19 20 -- W: 3, S: 1, T: 1268.000, Rj: 422.667 (idle: 57.333)
+Workstation 9: 21 22 24 -- W: 2, S: 2, T: 952.000, Rj: 476.000 (idle: 4.000)
+Workstation 10: 23 27 -- W: 2, S: 1, T: 932.000, Rj: 466.000 (idle: 14.000)
+Workstation 11: 25 26 -- W: 3, S: 0, T: 1240.000, Rj: 413.333 (idle: 66.667)
+Workstation 12: 28 29 30 -- W: 3, S: 0, T: 1018.000, Rj: 339.333 (idle: 140.667)
+Workstation 13: 31 32 -- W: 1, S: 1, T: 454.000, Rj: 454.000 (idle: 26.000)
+32 workers, 12 saved
+Wall time : 15.629s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 1]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.751s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 1]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.564s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 1]  
+Optimal idleTime = 1.000 (R = 6.000, avgRj = 5.889)
+9 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 2: 2 16 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 5 7 -- W: 3, S: 1, T: 17.000, Rj: 5.667 (idle: 0.333)
+Workstation 4: 6 8 9 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 5: 10 15 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 11 14 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 7: 12 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 17 18 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 9: 19 20 21 -- W: 2, S: 2, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 7.496s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 1]  
+Optimal idleTime = 0.500 (R = 7.000, avgRj = 6.944)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 8 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 7 -- W: 3, S: 2, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 9 11 13 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 5: 10 18 24 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 12 14 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 7: 15 16 17 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 8: 19 21 22 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 9: 23 25 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+18 workers, 12 saved
+Wall time : 9.534s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 1]  
+Optimal idleTime = 5.667 (R = 11.000, avgRj = 10.485)
+11 workstations
+Workstation 1: 1 13 19 -- W: 3, S: 1, T: 31.000, Rj: 10.333 (idle: 0.667)
+Workstation 2: 2 12 18 -- W: 3, S: 1, T: 32.000, Rj: 10.667 (idle: 0.333)
+Workstation 3: 3 16 17 -- W: 3, S: 1, T: 31.000, Rj: 10.333 (idle: 0.667)
+Workstation 4: 4 14 -- W: 2, S: 1, T: 22.000, Rj: 11.000 (idle: 0.000)
+Workstation 5: 5 10 20 -- W: 2, S: 2, T: 22.000, Rj: 11.000 (idle: 0.000)
+Workstation 6: 6 7 8 -- W: 3, S: 1, T: 30.000, Rj: 10.000 (idle: 1.000)
+Workstation 7: 9 21 26 -- W: 3, S: 1, T: 31.000, Rj: 10.333 (idle: 0.667)
+Workstation 8: 11 29 30 -- W: 3, S: 2, T: 30.000, Rj: 10.000 (idle: 1.000)
+Workstation 9: 15 24 25 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 10: 22 23 -- W: 3, S: 1, T: 30.000, Rj: 10.000 (idle: 1.000)
+Workstation 11: 27 28 -- W: 3, S: 1, T: 32.000, Rj: 10.667 (idle: 0.333)
+31 workers, 13 saved
+Wall time : 9.800s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 2]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.617s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 2]  
+Optimal idleTime = 5.333 (R = 17.000, avgRj = 16.515)
+11 workstations
+Workstation 1: 1 2 7 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 2: 3 26 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 3: 4 5 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 4: 6 12 25 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 5: 8 14 15 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 6: 9 10 13 -- W: 1, S: 2, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 7: 11 16 18 -- W: 3, S: 1, T: 45.000, Rj: 15.000 (idle: 2.000)
+Workstation 8: 17 19 27 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 9: 20 21 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 10: 22 23 28 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 3.333)
+Workstation 11: 24 29 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+20 workers, 13 saved
+Wall time : 12.254s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 2]  
+Optimal idleTime = 20.833 (R = 22.000, avgRj = 20.397)
+13 workstations
+Workstation 1: 1 12 17 -- W: 3, S: 2, T: 61.000, Rj: 20.333 (idle: 1.667)
+Workstation 2: 2 3 10 -- W: 2, S: 2, T: 38.000, Rj: 19.000 (idle: 3.000)
+Workstation 3: 4 18 19 -- W: 2, S: 1, T: 43.000, Rj: 21.500 (idle: 0.500)
+Workstation 4: 5 6 7 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 5: 8 21 22 -- W: 1, S: 2, T: 21.000, Rj: 21.000 (idle: 1.000)
+Workstation 6: 9 -- W: 1, S: 0, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 7: 11 14 15 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 0.000)
+Workstation 8: 13 25 30 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 5.500)
+Workstation 9: 16 20 -- W: 3, S: 1, T: 58.000, Rj: 19.333 (idle: 2.667)
+Workstation 10: 23 31 32 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 11: 24 26 27 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 5.500)
+Workstation 12: 28 29 34 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 0.000)
+Workstation 13: 33 35 -- W: 2, S: 1, T: 42.000, Rj: 21.000 (idle: 1.000)
+24 workers, 21 saved
+Wall time : 20.127s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 2]  
+Optimal idleTime = 20.667 (R = 77.000, avgRj = 74.933)
+10 workstations
+Workstation 1: 1 4 -- W: 1, S: 1, T: 76.000, Rj: 76.000 (idle: 1.000)
+Workstation 2: 2 5 21 -- W: 1, S: 2, T: 77.000, Rj: 77.000 (idle: 0.000)
+Workstation 3: 3 13 16 -- W: 2, S: 2, T: 149.000, Rj: 74.500 (idle: 2.500)
+Workstation 4: 6 19 23 -- W: 1, S: 2, T: 77.000, Rj: 77.000 (idle: 0.000)
+Workstation 5: 7 14 22 -- W: 1, S: 2, T: 77.000, Rj: 77.000 (idle: 0.000)
+Workstation 6: 8 9 17 -- W: 3, S: 1, T: 190.000, Rj: 63.333 (idle: 13.667)
+Workstation 7: 10 24 26 -- W: 1, S: 2, T: 77.000, Rj: 77.000 (idle: 0.000)
+Workstation 8: 11 12 25 -- W: 2, S: 2, T: 147.000, Rj: 73.500 (idle: 3.500)
+Workstation 9: 15 28 -- W: 1, S: 1, T: 77.000, Rj: 77.000 (idle: 0.000)
+Workstation 10: 18 20 27 -- W: 1, S: 2, T: 77.000, Rj: 77.000 (idle: 0.000)
+14 workers, 17 saved
+Wall time : 13.527s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 2]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 2 6 -- W: 3, S: 1, T: 10.000, Rj: 3.333 (idle: 0.667)
+Workstation 2: 3 5 8 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 3: 4 10 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+12 workers, 5 saved
+Wall time : 4.480s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 2]  
+Optimal idleTime = 0.667 (R = 3.000, avgRj = 2.867)
+5 workstations
+Workstation 1: 1 3 -- W: 3, S: 1, T: 9.000, Rj: 3.000 (idle: 0.000)
+Workstation 2: 2 4 -- W: 3, S: 0, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 3: 5 8 -- W: 3, S: 1, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 4: 6 7 -- W: 2, S: 1, T: 6.000, Rj: 3.000 (idle: 0.000)
+Workstation 5: 9 -- W: 2, S: 0, T: 6.000, Rj: 3.000 (idle: 0.000)
+13 workers, 3 saved
+Wall time : 4.097s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 2]  
+Optimal idleTime = 253.667 (R = 543.000, avgRj = 521.861)
+12 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 1, T: 1086.000, Rj: 543.000 (idle: 0.000)
+Workstation 2: 3 -- W: 1, S: 0, T: 520.000, Rj: 520.000 (idle: 23.000)
+Workstation 3: 4 6 -- W: 3, S: 1, T: 1596.000, Rj: 532.000 (idle: 11.000)
+Workstation 4: 7 20 -- W: 1, S: 1, T: 538.000, Rj: 538.000 (idle: 5.000)
+Workstation 5: 8 15 16 -- W: 3, S: 1, T: 1608.000, Rj: 536.000 (idle: 7.000)
+Workstation 6: 9 10 11 -- W: 3, S: 1, T: 1566.000, Rj: 522.000 (idle: 21.000)
+Workstation 7: 12 13 14 -- W: 2, S: 2, T: 1008.000, Rj: 504.000 (idle: 39.000)
+Workstation 8: 17 18 19 -- W: 3, S: 2, T: 1622.000, Rj: 540.667 (idle: 2.333)
+Workstation 9: 21 22 24 -- W: 2, S: 1, T: 952.000, Rj: 476.000 (idle: 67.000)
+Workstation 10: 23 31 32 -- W: 2, S: 2, T: 998.000, Rj: 499.000 (idle: 44.000)
+Workstation 11: 25 26 27 -- W: 3, S: 1, T: 1628.000, Rj: 542.667 (idle: 0.333)
+Workstation 12: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 34.000)
+27 workers, 14 saved
+Wall time : 13.982s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 2]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.872s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 2]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.868s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 2]  
+Optimal idleTime = 2.500 (R = 7.000, avgRj = 6.643)
+7 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 1.000)
+Workstation 2: 2 5 7 -- W: 3, S: 2, T: 20.000, Rj: 6.667 (idle: 0.333)
+Workstation 3: 6 8 14 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 9 11 13 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 5: 10 12 15 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 16 17 20 -- W: 3, S: 1, T: 19.000, Rj: 6.333 (idle: 0.667)
+Workstation 7: 18 19 21 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+16 workers, 9 saved
+Wall time : 6.412s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 2]  
+Optimal idleTime = 2.333 (R = 5.500, avgRj = 5.241)
+9 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 2: 4 5 -- W: 3, S: 0, T: 14.000, Rj: 4.667 (idle: 0.833)
+Workstation 3: 6 8 9 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 4: 7 12 15 -- W: 3, S: 1, T: 14.000, Rj: 4.667 (idle: 0.833)
+Workstation 5: 10 20 21 -- W: 2, S: 2, T: 11.000, Rj: 5.500 (idle: 0.000)
+Workstation 6: 11 13 14 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.000)
+Workstation 7: 16 18 24 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 8: 17 23 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 9: 19 22 25 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.000)
+24 workers, 9 saved
+Wall time : 8.757s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 2]  
+Optimal idleTime = 4.000 (R = 16.000, avgRj = 15.636)
+11 workstations
+Workstation 1: 1 5 6 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 2: 2 12 16 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 3: 3 4 7 -- W: 3, S: 1, T: 43.000, Rj: 14.333 (idle: 1.667)
+Workstation 4: 8 9 13 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 5: 10 14 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 6: 11 17 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 7: 15 22 26 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 8: 18 20 21 -- W: 3, S: 1, T: 47.000, Rj: 15.667 (idle: 0.333)
+Workstation 9: 19 24 25 -- W: 3, S: 2, T: 42.000, Rj: 14.000 (idle: 2.000)
+Workstation 10: 23 27 28 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 0.000)
+Workstation 11: 29 30 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+21 workers, 14 saved
+Wall time : 11.288s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 3]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.540s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 3]  
+Optimal idleTime = 4.000 (R = 14.000, avgRj = 13.600)
+10 workstations
+Workstation 1: 1 2 6 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 2.000)
+Workstation 2: 3 4 7 -- W: 2, S: 2, T: 28.000, Rj: 14.000 (idle: 0.000)
+Workstation 3: 5 10 12 -- W: 2, S: 1, T: 28.000, Rj: 14.000 (idle: 0.000)
+Workstation 4: 8 15 19 -- W: 3, S: 1, T: 40.000, Rj: 13.333 (idle: 0.667)
+Workstation 5: 9 26 27 -- W: 1, S: 2, T: 14.000, Rj: 14.000 (idle: 0.000)
+Workstation 6: 11 16 25 -- W: 3, S: 1, T: 42.000, Rj: 14.000 (idle: 0.000)
+Workstation 7: 13 14 21 -- W: 1, S: 2, T: 14.000, Rj: 14.000 (idle: 0.000)
+Workstation 8: 17 18 22 -- W: 3, S: 1, T: 40.000, Rj: 13.333 (idle: 0.667)
+Workstation 9: 20 23 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 0.333)
+Workstation 10: 24 28 29 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 0.333)
+24 workers, 13 saved
+Wall time : 12.041s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 3]  
+Optimal idleTime = 9.167 (R = 15.000, avgRj = 14.295)
+13 workstations
+Workstation 1: 1 5 17 -- W: 3, S: 1, T: 37.000, Rj: 12.333 (idle: 2.667)
+Workstation 2: 2 3 9 -- W: 2, S: 2, T: 30.000, Rj: 15.000 (idle: 0.000)
+Workstation 3: 4 18 19 -- W: 3, S: 2, T: 43.000, Rj: 14.333 (idle: 0.667)
+Workstation 4: 6 12 -- W: 3, S: 0, T: 44.000, Rj: 14.667 (idle: 0.333)
+Workstation 5: 7 8 10 -- W: 3, S: 1, T: 37.000, Rj: 12.333 (idle: 2.667)
+Workstation 6: 11 27 34 -- W: 2, S: 2, T: 30.000, Rj: 15.000 (idle: 0.000)
+Workstation 7: 13 14 15 -- W: 3, S: 2, T: 44.000, Rj: 14.667 (idle: 0.333)
+Workstation 8: 16 -- W: 2, S: 0, T: 29.000, Rj: 14.500 (idle: 0.500)
+Workstation 9: 20 21 22 -- W: 3, S: 1, T: 45.000, Rj: 15.000 (idle: 0.000)
+Workstation 10: 23 24 31 -- W: 3, S: 2, T: 44.000, Rj: 14.667 (idle: 0.333)
+Workstation 11: 25 26 30 -- W: 1, S: 2, T: 15.000, Rj: 15.000 (idle: 0.000)
+Workstation 12: 28 32 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 1.333)
+Workstation 13: 29 33 35 -- W: 3, S: 2, T: 44.000, Rj: 14.667 (idle: 0.333)
+34 workers, 18 saved
+Wall time : 19.993s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 3]  
+Optimal idleTime = 20.333 (R = 57.000, avgRj = 54.967)
+10 workstations
+Workstation 1: 1 8 9 -- W: 3, S: 2, T: 163.000, Rj: 54.333 (idle: 2.667)
+Workstation 2: 2 25 -- W: 3, S: 1, T: 166.000, Rj: 55.333 (idle: 1.667)
+Workstation 3: 3 24 26 -- W: 1, S: 2, T: 57.000, Rj: 57.000 (idle: 0.000)
+Workstation 4: 4 13 -- W: 2, S: 1, T: 114.000, Rj: 57.000 (idle: 0.000)
+Workstation 5: 5 10 23 -- W: 1, S: 2, T: 57.000, Rj: 57.000 (idle: 0.000)
+Workstation 6: 6 20 21 -- W: 2, S: 2, T: 111.000, Rj: 55.500 (idle: 1.500)
+Workstation 7: 7 11 12 -- W: 1, S: 2, T: 57.000, Rj: 57.000 (idle: 0.000)
+Workstation 8: 14 15 28 -- W: 3, S: 1, T: 129.000, Rj: 43.000 (idle: 14.000)
+Workstation 9: 16 17 18 -- W: 2, S: 2, T: 113.000, Rj: 56.500 (idle: 0.500)
+Workstation 10: 19 22 27 -- W: 1, S: 2, T: 57.000, Rj: 57.000 (idle: 0.000)
+19 workers, 17 saved
+Wall time : 11.536s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 3]  
+Optimal idleTime = 0.333 (R = 4.667, avgRj = 4.583)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 2: 3 4 6 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 3: 7 8 10 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 4: 9 11 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+10 workers, 7 saved
+Wall time : 4.262s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 3]  
+Optimal idleTime = 0.667 (R = 3.000, avgRj = 2.867)
+5 workstations
+Workstation 1: 1 3 -- W: 3, S: 1, T: 9.000, Rj: 3.000 (idle: 0.000)
+Workstation 2: 2 4 -- W: 3, S: 0, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 3: 5 8 -- W: 3, S: 1, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 4: 6 7 -- W: 2, S: 1, T: 6.000, Rj: 3.000 (idle: 0.000)
+Workstation 5: 9 -- W: 2, S: 0, T: 6.000, Rj: 3.000 (idle: 0.000)
+13 workers, 3 saved
+Wall time : 4.021s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 3]  
+Optimal idleTime = 253.667 (R = 543.000, avgRj = 521.861)
+12 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 1, T: 1086.000, Rj: 543.000 (idle: 0.000)
+Workstation 2: 3 -- W: 1, S: 0, T: 520.000, Rj: 520.000 (idle: 23.000)
+Workstation 3: 4 6 -- W: 3, S: 1, T: 1596.000, Rj: 532.000 (idle: 11.000)
+Workstation 4: 7 20 -- W: 1, S: 1, T: 538.000, Rj: 538.000 (idle: 5.000)
+Workstation 5: 8 15 16 -- W: 3, S: 1, T: 1608.000, Rj: 536.000 (idle: 7.000)
+Workstation 6: 9 10 11 -- W: 3, S: 1, T: 1566.000, Rj: 522.000 (idle: 21.000)
+Workstation 7: 12 13 14 -- W: 2, S: 2, T: 1008.000, Rj: 504.000 (idle: 39.000)
+Workstation 8: 17 18 19 -- W: 3, S: 2, T: 1622.000, Rj: 540.667 (idle: 2.333)
+Workstation 9: 21 22 24 -- W: 2, S: 1, T: 952.000, Rj: 476.000 (idle: 67.000)
+Workstation 10: 23 31 32 -- W: 2, S: 2, T: 998.000, Rj: 499.000 (idle: 44.000)
+Workstation 11: 25 26 27 -- W: 3, S: 1, T: 1628.000, Rj: 542.667 (idle: 0.333)
+Workstation 12: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 34.000)
+27 workers, 14 saved
+Wall time : 15.859s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 3]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.983s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 3]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.907s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 3]  
+Optimal idleTime = 1.167 (R = 6.000, avgRj = 5.854)
+8 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 2: 2 5 6 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 3: 7 8 14 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 4: 9 12 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 5: 10 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 11 15 16 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.500)
+Workstation 7: 17 19 20 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 18 21 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 7.023s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 3]  
+Optimal idleTime = 0.500 (R = 7.000, avgRj = 6.944)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 8 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 7 -- W: 3, S: 2, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 9 11 13 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 5: 10 17 21 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 12 14 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 7: 15 19 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 8: 16 23 24 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 9: 18 22 25 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+18 workers, 12 saved
+Wall time : 9.470s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 3]  
+Optimal idleTime = 4.500 (R = 12.500, avgRj = 12.091)
+11 workstations
+Workstation 1: 1 2 4 -- W: 2, S: 1, T: 25.000, Rj: 12.500 (idle: 0.000)
+Workstation 2: 3 5 12 -- W: 3, S: 2, T: 36.000, Rj: 12.000 (idle: 0.500)
+Workstation 3: 6 7 13 -- W: 2, S: 2, T: 25.000, Rj: 12.500 (idle: 0.000)
+Workstation 4: 8 16 20 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.500)
+Workstation 5: 9 24 25 -- W: 2, S: 2, T: 25.000, Rj: 12.500 (idle: 0.000)
+Workstation 6: 10 14 15 -- W: 2, S: 1, T: 25.000, Rj: 12.500 (idle: 0.000)
+Workstation 7: 11 29 30 -- W: 3, S: 2, T: 30.000, Rj: 10.000 (idle: 2.500)
+Workstation 8: 17 21 22 -- W: 3, S: 2, T: 37.000, Rj: 12.333 (idle: 0.167)
+Workstation 9: 18 23 26 -- W: 3, S: 1, T: 35.000, Rj: 11.667 (idle: 0.833)
+Workstation 10: 19 28 -- W: 2, S: 1, T: 25.000, Rj: 12.500 (idle: 0.000)
+Workstation 11: 27 -- W: 2, S: 0, T: 25.000, Rj: 12.500 (idle: 0.000)
+27 workers, 15 saved
+Wall time : 11.314s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 4]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.706s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 4]  
+Optimal idleTime = 3.500 (R = 20.500, avgRj = 20.150)
+10 workstations
+Workstation 1: 1 2 3 -- W: 2, S: 1, T: 41.000, Rj: 20.500 (idle: 0.000)
+Workstation 2: 4 5 26 -- W: 1, S: 2, T: 19.000, Rj: 19.000 (idle: 1.500)
+Workstation 3: 6 8 25 -- W: 2, S: 1, T: 40.000, Rj: 20.000 (idle: 0.500)
+Workstation 4: 7 9 12 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 0.500)
+Workstation 5: 10 11 15 -- W: 2, S: 2, T: 41.000, Rj: 20.500 (idle: 0.000)
+Workstation 6: 13 14 16 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 0.500)
+Workstation 7: 17 18 19 -- W: 2, S: 1, T: 41.000, Rj: 20.500 (idle: 0.000)
+Workstation 8: 20 23 -- W: 2, S: 1, T: 41.000, Rj: 20.500 (idle: 0.000)
+Workstation 9: 21 22 27 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 0.500)
+Workstation 10: 24 28 29 -- W: 2, S: 1, T: 41.000, Rj: 20.500 (idle: 0.000)
+16 workers, 15 saved
+Wall time : 10.600s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 4]  
+Optimal idleTime = 21.333 (R = 23.000, avgRj = 21.222)
+12 workstations
+Workstation 1: 1 10 -- W: 3, S: 1, T: 59.000, Rj: 19.667 (idle: 3.333)
+Workstation 2: 2 5 6 -- W: 1, S: 2, T: 23.000, Rj: 23.000 (idle: 0.000)
+Workstation 3: 3 20 21 -- W: 2, S: 2, T: 40.000, Rj: 20.000 (idle: 3.000)
+Workstation 4: 4 24 32 -- W: 2, S: 1, T: 46.000, Rj: 23.000 (idle: 0.000)
+Workstation 5: 7 14 15 -- W: 1, S: 2, T: 23.000, Rj: 23.000 (idle: 0.000)
+Workstation 6: 8 12 16 -- W: 3, S: 2, T: 64.000, Rj: 21.333 (idle: 1.667)
+Workstation 7: 9 23 25 -- W: 2, S: 1, T: 43.000, Rj: 21.500 (idle: 1.500)
+Workstation 8: 11 33 34 -- W: 3, S: 1, T: 65.000, Rj: 21.667 (idle: 1.333)
+Workstation 9: 13 26 27 -- W: 2, S: 1, T: 33.000, Rj: 16.500 (idle: 6.500)
+Workstation 10: 17 18 19 -- W: 1, S: 2, T: 23.000, Rj: 23.000 (idle: 0.000)
+Workstation 11: 22 30 31 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 3.000)
+Workstation 12: 28 29 35 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 1.000)
+23 workers, 19 saved
+Wall time : 15.522s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 4]  
+Optimal idleTime = 7.500 (R = 58.000, avgRj = 57.250)
+10 workstations
+Workstation 1: 1 8 9 -- W: 3, S: 2, T: 163.000, Rj: 54.333 (idle: 3.667)
+Workstation 2: 2 13 15 -- W: 3, S: 2, T: 172.000, Rj: 57.333 (idle: 0.667)
+Workstation 3: 3 7 18 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 4: 4 14 -- W: 1, S: 1, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 5: 5 16 25 -- W: 2, S: 2, T: 116.000, Rj: 58.000 (idle: 0.000)
+Workstation 6: 6 20 24 -- W: 2, S: 2, T: 115.000, Rj: 57.500 (idle: 0.500)
+Workstation 7: 10 23 27 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 8: 11 12 21 -- W: 1, S: 2, T: 57.000, Rj: 57.000 (idle: 1.000)
+Workstation 9: 17 28 -- W: 3, S: 1, T: 169.000, Rj: 56.333 (idle: 1.667)
+Workstation 10: 19 22 26 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+18 workers, 18 saved
+Wall time : 11.656s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 4]  
+Optimal idleTime = 0.333 (R = 4.667, avgRj = 4.583)
+4 workstations
+Workstation 1: 1 4 5 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 2: 2 3 6 -- W: 2, S: 2, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 3: 7 8 10 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 4: 9 11 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+10 workers, 7 saved
+Wall time : 3.731s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 4]  
+Optimal idleTime = 0.667 (R = 3.000, avgRj = 2.867)
+5 workstations
+Workstation 1: 1 3 -- W: 3, S: 1, T: 9.000, Rj: 3.000 (idle: 0.000)
+Workstation 2: 2 4 -- W: 3, S: 0, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 3: 5 8 -- W: 3, S: 1, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 4: 6 7 -- W: 2, S: 1, T: 6.000, Rj: 3.000 (idle: 0.000)
+Workstation 5: 9 -- W: 2, S: 0, T: 6.000, Rj: 3.000 (idle: 0.000)
+13 workers, 3 saved
+Wall time : 3.301s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 4]  
+Optimal idleTime = 253.667 (R = 543.000, avgRj = 521.861)
+12 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 1, T: 1086.000, Rj: 543.000 (idle: 0.000)
+Workstation 2: 3 -- W: 1, S: 0, T: 520.000, Rj: 520.000 (idle: 23.000)
+Workstation 3: 4 6 -- W: 3, S: 1, T: 1596.000, Rj: 532.000 (idle: 11.000)
+Workstation 4: 7 20 -- W: 1, S: 1, T: 538.000, Rj: 538.000 (idle: 5.000)
+Workstation 5: 8 15 16 -- W: 3, S: 1, T: 1608.000, Rj: 536.000 (idle: 7.000)
+Workstation 6: 9 10 11 -- W: 3, S: 1, T: 1566.000, Rj: 522.000 (idle: 21.000)
+Workstation 7: 12 13 14 -- W: 2, S: 2, T: 1008.000, Rj: 504.000 (idle: 39.000)
+Workstation 8: 17 18 19 -- W: 3, S: 2, T: 1622.000, Rj: 540.667 (idle: 2.333)
+Workstation 9: 21 22 24 -- W: 2, S: 1, T: 952.000, Rj: 476.000 (idle: 67.000)
+Workstation 10: 23 31 32 -- W: 2, S: 2, T: 998.000, Rj: 499.000 (idle: 44.000)
+Workstation 11: 25 26 27 -- W: 3, S: 1, T: 1628.000, Rj: 542.667 (idle: 0.333)
+Workstation 12: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 34.000)
+27 workers, 14 saved
+Wall time : 18.365s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 4]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.634s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 4]  
+Optimal idleTime = 0.333 (R = 3.000, avgRj = 2.917)
+4 workstations
+Workstation 1: 1 2 -- W: 2, S: 1, T: 6.000, Rj: 3.000 (idle: 0.000)
+Workstation 2: 3 5 -- W: 3, S: 1, T: 9.000, Rj: 3.000 (idle: 0.000)
+Workstation 3: 4 7 -- W: 3, S: 0, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 4: 6 -- W: 2, S: 0, T: 6.000, Rj: 3.000 (idle: 0.000)
+10 workers, 2 saved
+Wall time : 3.484s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 4]  
+Optimal idleTime = 2.333 (R = 6.500, avgRj = 6.208)
+8 workstations
+Workstation 1: 1 3 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.000)
+Workstation 2: 2 4 5 -- W: 3, S: 1, T: 17.000, Rj: 5.667 (idle: 0.833)
+Workstation 3: 6 7 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.500)
+Workstation 4: 8 9 12 -- W: 2, S: 2, T: 13.000, Rj: 6.500 (idle: 0.000)
+Workstation 5: 10 15 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.500)
+Workstation 6: 11 14 21 -- W: 2, S: 2, T: 13.000, Rj: 6.500 (idle: 0.000)
+Workstation 7: 13 16 18 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.000)
+Workstation 8: 17 19 20 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.500)
+17 workers, 10 saved
+Wall time : 6.406s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 4]  
+Optimal idleTime = 2.833 (R = 7.000, avgRj = 6.685)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 8 -- W: 3, S: 1, T: 20.000, Rj: 6.667 (idle: 0.333)
+Workstation 4: 7 12 15 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 5: 9 13 14 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 6: 10 16 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 7: 11 17 23 -- W: 3, S: 1, T: 19.000, Rj: 6.333 (idle: 0.667)
+Workstation 8: 18 22 25 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 9: 19 21 24 -- W: 3, S: 1, T: 17.000, Rj: 5.667 (idle: 1.333)
+19 workers, 11 saved
+Wall time : 7.745s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 4]  
+Optimal idleTime = 4.167 (R = 12.000, avgRj = 11.621)
+11 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.667)
+Workstation 2: 4 12 16 -- W: 3, S: 1, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 3: 5 6 20 -- W: 2, S: 2, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 4: 7 8 15 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 1.000)
+Workstation 5: 9 21 22 -- W: 3, S: 2, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 6: 10 11 23 -- W: 3, S: 2, T: 34.000, Rj: 11.333 (idle: 0.667)
+Workstation 7: 13 14 19 -- W: 3, S: 1, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 8: 17 18 -- W: 1, S: 1, T: 12.000, Rj: 12.000 (idle: 0.000)
+Workstation 9: 24 25 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 10: 26 27 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.667)
+Workstation 11: 28 29 30 -- W: 2, S: 2, T: 23.000, Rj: 11.500 (idle: 0.500)
+28 workers, 15 saved
+Wall time : 11.538s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 5]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.405s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 5]  
+Optimal idleTime = 4.000 (R = 16.000, avgRj = 15.600)
+10 workstations
+Workstation 1: 1 3 12 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 2: 2 5 6 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 2.333)
+Workstation 3: 4 19 21 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 4: 7 9 10 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 5: 8 13 16 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 6: 11 18 22 -- W: 3, S: 2, T: 47.000, Rj: 15.667 (idle: 0.333)
+Workstation 7: 14 15 25 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 8: 17 20 26 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 9: 23 28 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 10: 24 27 29 -- W: 3, S: 1, T: 44.000, Rj: 14.667 (idle: 1.333)
+21 workers, 13 saved
+Wall time : 10.907s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 5]  
+Optimal idleTime = 20.667 (R = 22.000, avgRj = 20.410)
+13 workstations
+Workstation 1: 1 10 -- W: 3, S: 1, T: 59.000, Rj: 19.667 (idle: 2.333)
+Workstation 2: 2 19 -- W: 1, S: 1, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 3: 3 21 22 -- W: 1, S: 2, T: 21.000, Rj: 21.000 (idle: 1.000)
+Workstation 4: 4 -- W: 1, S: 0, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 5: 5 6 7 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 6: 8 12 18 -- W: 2, S: 2, T: 37.000, Rj: 18.500 (idle: 3.500)
+Workstation 7: 9 14 15 -- W: 2, S: 1, T: 43.000, Rj: 21.500 (idle: 0.500)
+Workstation 8: 11 33 34 -- W: 3, S: 2, T: 65.000, Rj: 21.667 (idle: 0.333)
+Workstation 9: 13 30 31 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 5.500)
+Workstation 10: 16 17 20 -- W: 3, S: 2, T: 60.000, Rj: 20.000 (idle: 2.000)
+Workstation 11: 23 25 32 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 12: 24 26 27 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 5.500)
+Workstation 13: 28 29 35 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 0.000)
+24 workers, 21 saved
+Wall time : 19.792s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 5]  
+Optimal idleTime = 18.833 (R = 45.000, avgRj = 43.117)
+10 workstations
+Workstation 1: 1 19 26 -- W: 3, S: 2, T: 120.000, Rj: 40.000 (idle: 5.000)
+Workstation 2: 2 8 27 -- W: 3, S: 2, T: 123.000, Rj: 41.000 (idle: 4.000)
+Workstation 3: 3 10 23 -- W: 2, S: 2, T: 89.000, Rj: 44.500 (idle: 0.500)
+Workstation 4: 4 9 22 -- W: 1, S: 2, T: 45.000, Rj: 45.000 (idle: 0.000)
+Workstation 5: 5 21 28 -- W: 2, S: 2, T: 90.000, Rj: 45.000 (idle: 0.000)
+Workstation 6: 6 13 -- W: 3, S: 1, T: 135.000, Rj: 45.000 (idle: 0.000)
+Workstation 7: 7 17 18 -- W: 3, S: 2, T: 122.000, Rj: 40.667 (idle: 4.333)
+Workstation 8: 11 12 15 -- W: 1, S: 2, T: 45.000, Rj: 45.000 (idle: 0.000)
+Workstation 9: 14 16 20 -- W: 3, S: 2, T: 127.000, Rj: 42.333 (idle: 2.667)
+Workstation 10: 24 25 -- W: 3, S: 1, T: 128.000, Rj: 42.667 (idle: 2.333)
+24 workers, 18 saved
+Wall time : 13.445s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 5]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 2 6 -- W: 3, S: 1, T: 10.000, Rj: 3.333 (idle: 0.667)
+Workstation 2: 3 4 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 3: 5 8 10 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+12 workers, 5 saved
+Wall time : 4.197s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 5]  
+Optimal idleTime = 0.667 (R = 3.000, avgRj = 2.867)
+5 workstations
+Workstation 1: 1 3 -- W: 3, S: 1, T: 9.000, Rj: 3.000 (idle: 0.000)
+Workstation 2: 2 4 -- W: 3, S: 0, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 3: 5 8 -- W: 3, S: 1, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 4: 6 7 -- W: 2, S: 1, T: 6.000, Rj: 3.000 (idle: 0.000)
+Workstation 5: 9 -- W: 2, S: 0, T: 6.000, Rj: 3.000 (idle: 0.000)
+13 workers, 3 saved
+Wall time : 3.842s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 5]  
+Optimal idleTime = 489.667 (R = 666.000, avgRj = 625.194)
+12 workstations
+Workstation 1: 1 3 5 -- W: 2, S: 1, T: 1330.000, Rj: 665.000 (idle: 1.000)
+Workstation 2: 2 4 6 -- W: 3, S: 2, T: 1872.000, Rj: 624.000 (idle: 42.000)
+Workstation 3: 7 21 22 -- W: 1, S: 2, T: 666.000, Rj: 666.000 (idle: 0.000)
+Workstation 4: 8 9 11 -- W: 3, S: 0, T: 1510.000, Rj: 503.333 (idle: 162.667)
+Workstation 5: 10 12 13 -- W: 2, S: 1, T: 1318.000, Rj: 659.000 (idle: 7.000)
+Workstation 6: 14 15 -- W: 1, S: 1, T: 660.000, Rj: 660.000 (idle: 6.000)
+Workstation 7: 16 17 -- W: 2, S: 1, T: 1310.000, Rj: 655.000 (idle: 11.000)
+Workstation 8: 18 19 20 -- W: 2, S: 2, T: 1330.000, Rj: 665.000 (idle: 1.000)
+Workstation 9: 23 31 32 -- W: 2, S: 1, T: 998.000, Rj: 499.000 (idle: 167.000)
+Workstation 10: 24 27 28 -- W: 2, S: 1, T: 1240.000, Rj: 620.000 (idle: 46.000)
+Workstation 11: 25 26 -- W: 2, S: 1, T: 1240.000, Rj: 620.000 (idle: 46.000)
+Workstation 12: 29 30 -- W: 1, S: 1, T: 666.000, Rj: 666.000 (idle: 0.000)
+23 workers, 14 saved
+Wall time : 15.450s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 5]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.734s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 5]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.637s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 5]  
+Optimal idleTime = 1.000 (R = 6.000, avgRj = 5.889)
+9 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 2: 2 5 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 6 7 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+Workstation 4: 8 9 11 -- W: 3, S: 1, T: 15.000, Rj: 5.000 (idle: 1.000)
+Workstation 5: 10 15 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 12 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 7: 14 16 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 17 19 20 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 9: 18 21 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 5.997s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 5]  
+Optimal idleTime = 0.500 (R = 7.000, avgRj = 6.944)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 8 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 7 -- W: 3, S: 2, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 9 11 13 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 5: 10 22 24 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 12 14 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 7: 15 16 17 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 8: 18 19 21 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 9: 23 25 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+18 workers, 12 saved
+Wall time : 9.385s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 5]  
+Optimal idleTime = 4.000 (R = 12.000, avgRj = 11.636)
+11 workstations
+Workstation 1: 1 14 20 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 2: 2 3 16 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 3: 4 5 -- W: 1, S: 1, T: 12.000, Rj: 12.000 (idle: 0.000)
+Workstation 4: 6 15 21 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 5: 7 8 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 6: 9 26 27 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 7: 10 12 13 -- W: 2, S: 2, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 8: 11 22 24 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 9: 17 23 25 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 10: 18 29 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 11: 19 28 30 -- W: 3, S: 1, T: 27.000, Rj: 9.000 (idle: 3.000)
+28 workers, 15 saved
+Wall time : 10.228s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 6]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.272s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 6]  
+Optimal idleTime = 4.000 (R = 16.000, avgRj = 15.600)
+10 workstations
+Workstation 1: 1 3 12 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 2: 2 5 6 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 2.333)
+Workstation 3: 4 19 21 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 4: 7 9 10 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 5: 8 13 16 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 6: 11 18 22 -- W: 3, S: 2, T: 47.000, Rj: 15.667 (idle: 0.333)
+Workstation 7: 14 15 25 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 8: 17 26 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 9: 20 23 28 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 0.000)
+Workstation 10: 24 27 29 -- W: 3, S: 1, T: 44.000, Rj: 14.667 (idle: 1.333)
+21 workers, 13 saved
+Wall time : 10.340s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 6]  
+Optimal idleTime = 21.167 (R = 22.000, avgRj = 20.236)
+12 workstations
+Workstation 1: 1 10 17 -- W: 3, S: 2, T: 61.000, Rj: 20.333 (idle: 1.667)
+Workstation 2: 2 16 20 -- W: 3, S: 2, T: 61.000, Rj: 20.333 (idle: 1.667)
+Workstation 3: 3 21 22 -- W: 1, S: 2, T: 21.000, Rj: 21.000 (idle: 1.000)
+Workstation 4: 4 9 -- W: 2, S: 0, T: 44.000, Rj: 22.000 (idle: 0.000)
+Workstation 5: 5 6 7 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 6: 8 15 19 -- W: 2, S: 1, T: 43.000, Rj: 21.500 (idle: 0.500)
+Workstation 7: 11 33 34 -- W: 3, S: 2, T: 65.000, Rj: 21.667 (idle: 0.333)
+Workstation 8: 12 14 18 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 5.000)
+Workstation 9: 13 30 31 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 5.500)
+Workstation 10: 23 25 32 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 11: 24 26 27 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 5.500)
+Workstation 12: 28 29 35 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 0.000)
+24 workers, 21 saved
+Wall time : 16.506s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 6]  
+Optimal idleTime = 7.500 (R = 58.000, avgRj = 57.250)
+10 workstations
+Workstation 1: 1 8 9 -- W: 3, S: 2, T: 163.000, Rj: 54.333 (idle: 3.667)
+Workstation 2: 2 4 25 -- W: 3, S: 2, T: 172.000, Rj: 57.333 (idle: 0.667)
+Workstation 3: 3 7 18 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 4: 5 14 15 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 5: 6 11 20 -- W: 2, S: 2, T: 115.000, Rj: 57.500 (idle: 0.500)
+Workstation 6: 10 26 27 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 7: 12 21 24 -- W: 1, S: 2, T: 57.000, Rj: 57.000 (idle: 1.000)
+Workstation 8: 13 22 -- W: 2, S: 1, T: 116.000, Rj: 58.000 (idle: 0.000)
+Workstation 9: 16 19 23 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 10: 17 28 -- W: 3, S: 1, T: 169.000, Rj: 56.333 (idle: 1.667)
+18 workers, 18 saved
+Wall time : 10.663s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 6]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 2: 2 6 8 -- W: 3, S: 1, T: 10.000, Rj: 3.333 (idle: 0.667)
+Workstation 3: 4 10 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+12 workers, 5 saved
+Wall time : 4.163s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 6]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 3.579s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 6]  
+Optimal idleTime = 253.667 (R = 543.000, avgRj = 521.861)
+12 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 1, T: 1086.000, Rj: 543.000 (idle: 0.000)
+Workstation 2: 3 -- W: 1, S: 0, T: 520.000, Rj: 520.000 (idle: 23.000)
+Workstation 3: 4 6 -- W: 3, S: 1, T: 1596.000, Rj: 532.000 (idle: 11.000)
+Workstation 4: 7 20 -- W: 1, S: 1, T: 538.000, Rj: 538.000 (idle: 5.000)
+Workstation 5: 8 15 16 -- W: 3, S: 1, T: 1608.000, Rj: 536.000 (idle: 7.000)
+Workstation 6: 9 10 11 -- W: 3, S: 1, T: 1566.000, Rj: 522.000 (idle: 21.000)
+Workstation 7: 12 13 14 -- W: 2, S: 2, T: 1008.000, Rj: 504.000 (idle: 39.000)
+Workstation 8: 17 18 19 -- W: 3, S: 2, T: 1622.000, Rj: 540.667 (idle: 2.333)
+Workstation 9: 21 22 24 -- W: 2, S: 1, T: 952.000, Rj: 476.000 (idle: 67.000)
+Workstation 10: 23 31 32 -- W: 2, S: 2, T: 998.000, Rj: 499.000 (idle: 44.000)
+Workstation 11: 25 26 27 -- W: 3, S: 1, T: 1628.000, Rj: 542.667 (idle: 0.333)
+Workstation 12: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 34.000)
+27 workers, 14 saved
+Wall time : 16.037s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 6]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 4.037s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 6]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.825s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 6]  
+Optimal idleTime = 2.500 (R = 7.000, avgRj = 6.643)
+7 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 1.000)
+Workstation 2: 2 5 7 -- W: 3, S: 2, T: 20.000, Rj: 6.667 (idle: 0.333)
+Workstation 3: 6 8 14 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 9 10 12 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 5: 11 13 15 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 6: 16 17 20 -- W: 3, S: 1, T: 19.000, Rj: 6.333 (idle: 0.667)
+Workstation 7: 18 19 21 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+16 workers, 9 saved
+Wall time : 6.187s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 6]  
+Optimal idleTime = 2.333 (R = 6.000, avgRj = 5.741)
+9 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 2: 4 5 6 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 7 11 13 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 4: 8 9 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+Workstation 5: 10 17 23 -- W: 3, S: 2, T: 17.000, Rj: 5.667 (idle: 0.333)
+Workstation 6: 12 21 24 -- W: 3, S: 2, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 7: 14 20 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 15 19 22 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+Workstation 9: 16 18 25 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+22 workers, 11 saved
+Wall time : 8.986s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 6]  
+Optimal idleTime = 3.167 (R = 11.500, avgRj = 11.212)
+11 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.167)
+Workstation 2: 4 7 8 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.167)
+Workstation 3: 5 11 20 -- W: 3, S: 2, T: 32.000, Rj: 10.667 (idle: 0.833)
+Workstation 4: 6 18 24 -- W: 2, S: 1, T: 23.000, Rj: 11.500 (idle: 0.000)
+Workstation 5: 9 23 25 -- W: 3, S: 2, T: 34.000, Rj: 11.333 (idle: 0.167)
+Workstation 6: 10 15 16 -- W: 2, S: 1, T: 23.000, Rj: 11.500 (idle: 0.000)
+Workstation 7: 12 13 14 -- W: 3, S: 2, T: 32.000, Rj: 10.667 (idle: 0.833)
+Workstation 8: 17 21 -- W: 2, S: 1, T: 23.000, Rj: 11.500 (idle: 0.000)
+Workstation 9: 19 22 -- W: 3, S: 1, T: 32.000, Rj: 10.667 (idle: 0.833)
+Workstation 10: 26 27 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.167)
+Workstation 11: 28 29 30 -- W: 2, S: 2, T: 23.000, Rj: 11.500 (idle: 0.000)
+29 workers, 15 saved
+Wall time : 12.549s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 7]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.766s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 7]  
+Optimal idleTime = 5.500 (R = 17.000, avgRj = 16.450)
+10 workstations
+Workstation 1: 1 2 7 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 2: 3 26 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 3: 4 6 9 -- W: 1, S: 2, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 4: 5 8 11 -- W: 3, S: 1, T: 49.000, Rj: 16.333 (idle: 0.667)
+Workstation 5: 10 14 16 -- W: 1, S: 2, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 6: 12 15 19 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 7: 13 17 27 -- W: 2, S: 1, T: 33.000, Rj: 16.500 (idle: 0.500)
+Workstation 8: 18 20 21 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 9: 22 23 25 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 1.000)
+Workstation 10: 24 28 29 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 3.333)
+20 workers, 13 saved
+Wall time : 10.483s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 7]  
+Optimal idleTime = 20.667 (R = 22.000, avgRj = 20.410)
+13 workstations
+Workstation 1: 1 12 17 -- W: 3, S: 2, T: 61.000, Rj: 20.333 (idle: 1.667)
+Workstation 2: 2 15 -- W: 1, S: 1, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 3: 3 24 25 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 5.500)
+Workstation 4: 4 -- W: 1, S: 0, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 5: 5 6 7 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 6: 8 10 14 -- W: 2, S: 2, T: 37.000, Rj: 18.500 (idle: 3.500)
+Workstation 7: 9 18 19 -- W: 2, S: 1, T: 43.000, Rj: 21.500 (idle: 0.500)
+Workstation 8: 11 33 35 -- W: 3, S: 2, T: 65.000, Rj: 21.667 (idle: 0.333)
+Workstation 9: 13 26 27 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 5.500)
+Workstation 10: 16 20 -- W: 3, S: 1, T: 58.000, Rj: 19.333 (idle: 2.667)
+Workstation 11: 21 22 30 -- W: 1, S: 2, T: 21.000, Rj: 21.000 (idle: 1.000)
+Workstation 12: 23 31 32 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 13: 28 29 34 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 0.000)
+24 workers, 21 saved
+Wall time : 18.596s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 7]  
+Optimal idleTime = 15.333 (R = 59.000, avgRj = 57.467)
+10 workstations
+Workstation 1: 1 6 8 -- W: 3, S: 2, T: 159.000, Rj: 53.000 (idle: 6.000)
+Workstation 2: 2 -- W: 1, S: 0, T: 59.000, Rj: 59.000 (idle: 0.000)
+Workstation 3: 3 4 12 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 1.000)
+Workstation 4: 5 13 16 -- W: 2, S: 2, T: 117.000, Rj: 58.500 (idle: 0.500)
+Workstation 5: 7 9 20 -- W: 2, S: 2, T: 115.000, Rj: 57.500 (idle: 1.500)
+Workstation 6: 10 23 27 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 1.000)
+Workstation 7: 11 21 24 -- W: 1, S: 2, T: 59.000, Rj: 59.000 (idle: 0.000)
+Workstation 8: 14 15 25 -- W: 3, S: 1, T: 164.000, Rj: 54.667 (idle: 4.333)
+Workstation 9: 17 18 28 -- W: 3, S: 2, T: 177.000, Rj: 59.000 (idle: 0.000)
+Workstation 10: 19 22 26 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 1.000)
+18 workers, 17 saved
+Wall time : 9.368s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 7]  
+Optimal idleTime = 0.333 (R = 4.667, avgRj = 4.583)
+4 workstations
+Workstation 1: 1 4 5 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 2: 2 3 6 -- W: 2, S: 2, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 3: 7 8 10 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 4: 9 11 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+10 workers, 7 saved
+Wall time : 3.923s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 7]  
+Optimal idleTime = 0.667 (R = 3.000, avgRj = 2.867)
+5 workstations
+Workstation 1: 1 3 -- W: 3, S: 1, T: 9.000, Rj: 3.000 (idle: 0.000)
+Workstation 2: 2 4 -- W: 3, S: 0, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 3: 5 8 -- W: 3, S: 1, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 4: 6 7 -- W: 2, S: 1, T: 6.000, Rj: 3.000 (idle: 0.000)
+Workstation 5: 9 -- W: 2, S: 0, T: 6.000, Rj: 3.000 (idle: 0.000)
+13 workers, 3 saved
+Wall time : 3.661s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 7]  
+Optimal idleTime = 489.667 (R = 666.000, avgRj = 625.194)
+12 workstations
+Workstation 1: 1 3 5 -- W: 2, S: 1, T: 1330.000, Rj: 665.000 (idle: 1.000)
+Workstation 2: 2 4 6 -- W: 3, S: 2, T: 1872.000, Rj: 624.000 (idle: 42.000)
+Workstation 3: 7 21 22 -- W: 1, S: 2, T: 666.000, Rj: 666.000 (idle: 0.000)
+Workstation 4: 8 9 11 -- W: 3, S: 0, T: 1510.000, Rj: 503.333 (idle: 162.667)
+Workstation 5: 10 12 13 -- W: 2, S: 1, T: 1318.000, Rj: 659.000 (idle: 7.000)
+Workstation 6: 14 15 -- W: 1, S: 1, T: 660.000, Rj: 660.000 (idle: 6.000)
+Workstation 7: 16 17 -- W: 2, S: 1, T: 1310.000, Rj: 655.000 (idle: 11.000)
+Workstation 8: 18 19 20 -- W: 2, S: 2, T: 1330.000, Rj: 665.000 (idle: 1.000)
+Workstation 9: 23 31 32 -- W: 2, S: 1, T: 998.000, Rj: 499.000 (idle: 167.000)
+Workstation 10: 24 27 28 -- W: 2, S: 1, T: 1240.000, Rj: 620.000 (idle: 46.000)
+Workstation 11: 25 26 -- W: 2, S: 1, T: 1240.000, Rj: 620.000 (idle: 46.000)
+Workstation 12: 29 30 -- W: 1, S: 1, T: 666.000, Rj: 666.000 (idle: 0.000)
+23 workers, 14 saved
+Wall time : 16.057s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 7]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.745s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 7]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.435s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 7]  
+Optimal idleTime = 1.000 (R = 6.000, avgRj = 5.889)
+9 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 2: 2 11 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 5 7 -- W: 3, S: 1, T: 17.000, Rj: 5.667 (idle: 0.333)
+Workstation 4: 6 8 9 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 5: 10 15 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 12 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 7: 14 16 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 17 19 20 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 9: 18 21 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 7.029s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 7]  
+Optimal idleTime = 0.500 (R = 7.000, avgRj = 6.944)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 8 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 7 -- W: 3, S: 2, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 9 11 13 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 5: 10 17 21 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 12 14 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 7: 15 19 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 8: 16 23 24 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 9: 18 22 25 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+18 workers, 12 saved
+Wall time : 9.043s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 7]  
+Optimal idleTime = 4.000 (R = 16.000, avgRj = 15.636)
+11 workstations
+Workstation 1: 1 5 6 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 2: 2 12 18 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 3: 3 4 7 -- W: 3, S: 1, T: 43.000, Rj: 14.333 (idle: 1.667)
+Workstation 4: 8 10 17 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 5: 9 13 16 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 6: 11 14 19 -- W: 3, S: 1, T: 44.000, Rj: 14.667 (idle: 1.333)
+Workstation 7: 15 22 26 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 8: 20 -- W: 1, S: 0, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 9: 21 24 25 -- W: 3, S: 2, T: 45.000, Rj: 15.000 (idle: 1.000)
+Workstation 10: 23 27 28 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 0.000)
+Workstation 11: 29 30 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+21 workers, 14 saved
+Wall time : 10.804s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 8]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.771s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 8]  
+Optimal idleTime = 4.000 (R = 14.000, avgRj = 13.600)
+10 workstations
+Workstation 1: 1 2 6 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 2.000)
+Workstation 2: 3 4 7 -- W: 2, S: 2, T: 28.000, Rj: 14.000 (idle: 0.000)
+Workstation 3: 5 10 27 -- W: 2, S: 1, T: 28.000, Rj: 14.000 (idle: 0.000)
+Workstation 4: 8 15 19 -- W: 3, S: 1, T: 40.000, Rj: 13.333 (idle: 0.667)
+Workstation 5: 9 12 26 -- W: 1, S: 2, T: 14.000, Rj: 14.000 (idle: 0.000)
+Workstation 6: 11 16 25 -- W: 3, S: 1, T: 42.000, Rj: 14.000 (idle: 0.000)
+Workstation 7: 13 14 21 -- W: 1, S: 2, T: 14.000, Rj: 14.000 (idle: 0.000)
+Workstation 8: 17 18 22 -- W: 3, S: 1, T: 40.000, Rj: 13.333 (idle: 0.667)
+Workstation 9: 20 23 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 0.333)
+Workstation 10: 24 28 29 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 0.333)
+24 workers, 13 saved
+Wall time : 11.798s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 8]  
+Optimal idleTime = 14.167 (R = 15.000, avgRj = 13.988)
+14 workstations
+Workstation 1: 1 5 17 -- W: 3, S: 1, T: 37.000, Rj: 12.333 (idle: 2.667)
+Workstation 2: 2 8 9 -- W: 2, S: 2, T: 30.000, Rj: 15.000 (idle: 0.000)
+Workstation 3: 3 26 31 -- W: 1, S: 2, T: 15.000, Rj: 15.000 (idle: 0.000)
+Workstation 4: 4 11 -- W: 3, S: 1, T: 45.000, Rj: 15.000 (idle: 0.000)
+Workstation 5: 6 10 -- W: 3, S: 0, T: 44.000, Rj: 14.667 (idle: 0.333)
+Workstation 6: 7 12 18 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 3.667)
+Workstation 7: 13 27 34 -- W: 2, S: 2, T: 30.000, Rj: 15.000 (idle: 0.000)
+Workstation 8: 14 15 19 -- W: 3, S: 2, T: 40.000, Rj: 13.333 (idle: 1.667)
+Workstation 9: 16 21 25 -- W: 3, S: 1, T: 40.000, Rj: 13.333 (idle: 1.667)
+Workstation 10: 20 -- W: 2, S: 0, T: 29.000, Rj: 14.500 (idle: 0.500)
+Workstation 11: 22 30 -- W: 1, S: 1, T: 15.000, Rj: 15.000 (idle: 0.000)
+Workstation 12: 23 24 32 -- W: 3, S: 2, T: 40.000, Rj: 13.333 (idle: 1.667)
+Workstation 13: 28 29 -- W: 3, S: 1, T: 42.000, Rj: 14.000 (idle: 1.000)
+Workstation 14: 33 35 -- W: 3, S: 1, T: 42.000, Rj: 14.000 (idle: 1.000)
+35 workers, 17 saved
+Wall time : 21.715s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 8]  
+Optimal idleTime = 5.000 (R = 61.000, avgRj = 60.500)
+10 workstations
+Workstation 1: 1 19 23 -- W: 2, S: 2, T: 120.000, Rj: 60.000 (idle: 1.000)
+Workstation 2: 2 8 -- W: 2, S: 1, T: 121.000, Rj: 60.500 (idle: 0.500)
+Workstation 3: 3 21 28 -- W: 2, S: 2, T: 122.000, Rj: 61.000 (idle: 0.000)
+Workstation 4: 4 10 27 -- W: 1, S: 2, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 5: 5 14 18 -- W: 1, S: 2, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 6: 6 9 26 -- W: 1, S: 2, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 7: 7 16 17 -- W: 2, S: 2, T: 122.000, Rj: 61.000 (idle: 0.000)
+Workstation 8: 11 12 24 -- W: 1, S: 2, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 9: 13 15 22 -- W: 2, S: 2, T: 121.000, Rj: 60.500 (idle: 0.500)
+Workstation 10: 20 25 -- W: 3, S: 1, T: 174.000, Rj: 58.000 (idle: 3.000)
+17 workers, 18 saved
+Wall time : 10.832s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 8]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 2 6 -- W: 3, S: 1, T: 10.000, Rj: 3.333 (idle: 0.667)
+Workstation 2: 3 5 8 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 3: 4 10 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+12 workers, 5 saved
+Wall time : 4.464s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 8]  
+Optimal idleTime = 0.667 (R = 3.000, avgRj = 2.867)
+5 workstations
+Workstation 1: 1 3 -- W: 3, S: 1, T: 9.000, Rj: 3.000 (idle: 0.000)
+Workstation 2: 2 4 -- W: 3, S: 0, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 3: 5 8 -- W: 3, S: 1, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 4: 6 7 -- W: 2, S: 1, T: 6.000, Rj: 3.000 (idle: 0.000)
+Workstation 5: 9 -- W: 2, S: 0, T: 6.000, Rj: 3.000 (idle: 0.000)
+13 workers, 3 saved
+Wall time : 3.692s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 8]  
+Optimal idleTime = 429.333 (R = 466.667, avgRj = 430.889)
+12 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 1, T: 1330.000, Rj: 443.333 (idle: 23.333)
+Workstation 2: 2 6 8 -- W: 2, S: 1, T: 928.000, Rj: 464.000 (idle: 2.667)
+Workstation 3: 4 -- W: 3, S: 0, T: 1400.000, Rj: 466.667 (idle: 0.000)
+Workstation 4: 7 15 16 -- W: 3, S: 1, T: 1366.000, Rj: 455.333 (idle: 11.333)
+Workstation 5: 9 11 12 -- W: 3, S: 1, T: 1316.000, Rj: 438.667 (idle: 28.000)
+Workstation 6: 10 13 14 -- W: 3, S: 2, T: 1258.000, Rj: 419.333 (idle: 47.333)
+Workstation 7: 17 19 20 -- W: 3, S: 1, T: 1268.000, Rj: 422.667 (idle: 44.000)
+Workstation 8: 18 21 24 -- W: 3, S: 2, T: 1278.000, Rj: 426.000 (idle: 40.667)
+Workstation 9: 22 23 25 -- W: 3, S: 1, T: 1278.000, Rj: 426.000 (idle: 40.667)
+Workstation 10: 26 27 -- W: 3, S: 0, T: 1246.000, Rj: 415.333 (idle: 51.333)
+Workstation 11: 28 29 30 -- W: 3, S: 0, T: 1018.000, Rj: 339.333 (idle: 127.333)
+Workstation 12: 31 32 -- W: 1, S: 1, T: 454.000, Rj: 454.000 (idle: 12.667)
+33 workers, 11 saved
+Wall time : 15.412s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 8]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 4.108s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 8]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.784s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 8]  
+Optimal idleTime = 2.500 (R = 7.000, avgRj = 6.688)
+8 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 21 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 7 -- W: 3, S: 1, T: 17.000, Rj: 5.667 (idle: 1.333)
+Workstation 4: 6 8 14 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 5: 9 11 13 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 6: 10 12 15 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 7: 16 17 20 -- W: 3, S: 1, T: 19.000, Rj: 6.333 (idle: 0.667)
+Workstation 8: 18 19 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+16 workers, 9 saved
+Wall time : 6.173s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 8]  
+Optimal idleTime = 2.333 (R = 6.000, avgRj = 5.741)
+9 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 2: 4 8 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 5 6 9 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 4: 7 11 13 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 5: 10 17 23 -- W: 3, S: 2, T: 17.000, Rj: 5.667 (idle: 0.333)
+Workstation 6: 12 21 24 -- W: 3, S: 2, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 7: 14 20 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 15 19 22 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+Workstation 9: 16 18 25 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+22 workers, 11 saved
+Wall time : 9.358s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 8]  
+Optimal idleTime = 4.000 (R = 12.000, avgRj = 11.636)
+11 workstations
+Workstation 1: 1 5 11 -- W: 2, S: 2, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 2: 2 3 16 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 3: 4 22 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 4: 6 15 21 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 5: 7 8 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 6: 9 26 27 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 7: 10 12 13 -- W: 2, S: 2, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 8: 14 20 24 -- W: 3, S: 1, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 9: 17 23 25 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 10: 18 29 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 11: 19 28 30 -- W: 3, S: 1, T: 27.000, Rj: 9.000 (idle: 3.000)
+28 workers, 15 saved
+Wall time : 9.824s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 9]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.542s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 9]  
+Optimal idleTime = 4.000 (R = 16.000, avgRj = 15.600)
+10 workstations
+Workstation 1: 1 3 12 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 2: 2 15 19 -- W: 3, S: 1, T: 43.000, Rj: 14.333 (idle: 1.667)
+Workstation 3: 4 6 21 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 4: 5 14 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 5: 7 9 10 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 6: 8 13 16 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 7: 11 18 22 -- W: 3, S: 2, T: 47.000, Rj: 15.667 (idle: 0.333)
+Workstation 8: 17 20 26 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 9: 23 25 28 -- W: 3, S: 1, T: 46.000, Rj: 15.333 (idle: 0.667)
+Workstation 10: 24 27 29 -- W: 3, S: 1, T: 44.000, Rj: 14.667 (idle: 1.333)
+21 workers, 13 saved
+Wall time : 11.903s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 9]  
+Optimal idleTime = 15.667 (R = 17.000, avgRj = 15.795)
+13 workstations
+Workstation 1: 1 5 6 -- W: 3, S: 1, T: 49.000, Rj: 16.333 (idle: 0.667)
+Workstation 2: 2 3 4 -- W: 2, S: 2, T: 30.000, Rj: 15.000 (idle: 2.000)
+Workstation 3: 7 10 14 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 4: 8 16 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 5: 9 21 30 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.500)
+Workstation 6: 11 19 -- W: 3, S: 1, T: 42.000, Rj: 14.000 (idle: 3.000)
+Workstation 7: 12 17 18 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 8: 13 22 31 -- W: 3, S: 1, T: 38.000, Rj: 12.667 (idle: 4.333)
+Workstation 9: 15 20 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 1.000)
+Workstation 10: 23 32 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 11: 24 25 26 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.500)
+Workstation 12: 27 28 34 -- W: 3, S: 2, T: 47.000, Rj: 15.667 (idle: 1.333)
+Workstation 13: 29 33 35 -- W: 3, S: 2, T: 44.000, Rj: 14.667 (idle: 2.333)
+31 workers, 20 saved
+Wall time : 16.284s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 9]  
+Optimal idleTime = 33.833 (R = 51.000, avgRj = 47.617)
+10 workstations
+Workstation 1: 1 22 24 -- W: 2, S: 2, T: 99.000, Rj: 49.500 (idle: 1.500)
+Workstation 2: 2 11 20 -- W: 3, S: 2, T: 147.000, Rj: 49.000 (idle: 2.000)
+Workstation 3: 3 5 7 -- W: 1, S: 2, T: 51.000, Rj: 51.000 (idle: 0.000)
+Workstation 4: 4 21 25 -- W: 3, S: 2, T: 130.000, Rj: 43.333 (idle: 7.667)
+Workstation 5: 6 12 15 -- W: 1, S: 2, T: 51.000, Rj: 51.000 (idle: 0.000)
+Workstation 6: 8 9 10 -- W: 3, S: 2, T: 146.000, Rj: 48.667 (idle: 2.333)
+Workstation 7: 13 16 18 -- W: 3, S: 2, T: 124.000, Rj: 41.333 (idle: 9.667)
+Workstation 8: 14 28 -- W: 3, S: 1, T: 124.000, Rj: 41.333 (idle: 9.667)
+Workstation 9: 17 23 27 -- W: 2, S: 2, T: 102.000, Rj: 51.000 (idle: 0.000)
+Workstation 10: 19 26 -- W: 1, S: 1, T: 50.000, Rj: 50.000 (idle: 1.000)
+22 workers, 18 saved
+Wall time : 11.203s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 9]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 2 6 -- W: 3, S: 1, T: 10.000, Rj: 3.333 (idle: 0.667)
+Workstation 2: 3 5 8 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 3: 4 10 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+12 workers, 5 saved
+Wall time : 4.164s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 9]  
+Optimal idleTime = 0.667 (R = 3.000, avgRj = 2.867)
+5 workstations
+Workstation 1: 1 3 -- W: 3, S: 1, T: 9.000, Rj: 3.000 (idle: 0.000)
+Workstation 2: 2 4 -- W: 3, S: 0, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 3: 5 8 -- W: 3, S: 1, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 4: 6 7 -- W: 2, S: 1, T: 6.000, Rj: 3.000 (idle: 0.000)
+Workstation 5: 9 -- W: 2, S: 0, T: 6.000, Rj: 3.000 (idle: 0.000)
+13 workers, 3 saved
+Wall time : 3.604s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 9]  
+Optimal idleTime = 422.667 (R = 510.000, avgRj = 474.778)
+12 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 1, T: 1330.000, Rj: 443.333 (idle: 66.667)
+Workstation 2: 2 6 -- W: 1, S: 1, T: 472.000, Rj: 472.000 (idle: 38.000)
+Workstation 3: 4 -- W: 3, S: 0, T: 1400.000, Rj: 466.667 (idle: 43.333)
+Workstation 4: 7 18 21 -- W: 2, S: 2, T: 992.000, Rj: 496.000 (idle: 14.000)
+Workstation 5: 8 9 11 -- W: 3, S: 1, T: 1510.000, Rj: 503.333 (idle: 6.667)
+Workstation 6: 10 16 20 -- W: 3, S: 2, T: 1530.000, Rj: 510.000 (idle: 0.000)
+Workstation 7: 12 13 14 -- W: 2, S: 2, T: 1008.000, Rj: 504.000 (idle: 6.000)
+Workstation 8: 15 17 19 -- W: 3, S: 1, T: 1402.000, Rj: 467.333 (idle: 42.667)
+Workstation 9: 22 24 25 -- W: 3, S: 0, T: 1234.000, Rj: 411.333 (idle: 98.667)
+Workstation 10: 23 31 32 -- W: 2, S: 2, T: 998.000, Rj: 499.000 (idle: 11.000)
+Workstation 11: 26 27 -- W: 3, S: 0, T: 1246.000, Rj: 415.333 (idle: 94.667)
+Workstation 12: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 1.000)
+30 workers, 13 saved
+Wall time : 17.776s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 9]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.986s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 9]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.844s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 9]  
+Optimal idleTime = 1.167 (R = 6.000, avgRj = 5.854)
+8 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 2: 4 5 6 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 7 8 14 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 4: 9 12 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 5: 10 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 11 15 16 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.500)
+Workstation 7: 17 19 20 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 18 21 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 6.189s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 9]  
+Optimal idleTime = 2.333 (R = 6.000, avgRj = 5.741)
+9 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 2: 4 5 6 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 7 8 11 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 4: 9 12 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 5: 10 16 24 -- W: 2, S: 2, T: 12.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 13 14 15 -- W: 3, S: 0, T: 13.000, Rj: 4.333 (idle: 1.667)
+Workstation 7: 17 22 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 18 23 25 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+Workstation 9: 19 20 21 -- W: 2, S: 2, T: 12.000, Rj: 6.000 (idle: 0.000)
+22 workers, 11 saved
+Wall time : 9.093s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 9]  
+Optimal idleTime = 4.000 (R = 12.000, avgRj = 11.636)
+11 workstations
+Workstation 1: 1 10 -- W: 1, S: 1, T: 12.000, Rj: 12.000 (idle: 0.000)
+Workstation 2: 2 5 12 -- W: 2, S: 2, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 3: 3 13 14 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 4: 4 15 25 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 5: 6 7 23 -- W: 3, S: 2, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 6: 8 17 -- W: 1, S: 1, T: 12.000, Rj: 12.000 (idle: 0.000)
+Workstation 7: 9 26 27 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 8: 11 28 29 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 9: 16 20 24 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 1.000)
+Workstation 10: 18 19 30 -- W: 3, S: 1, T: 30.000, Rj: 10.000 (idle: 2.000)
+Workstation 11: 21 22 -- W: 3, S: 1, T: 35.000, Rj: 11.667 (idle: 0.333)
+28 workers, 15 saved
+Wall time : 12.219s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 10]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.962s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 10]  
+Optimal idleTime = 5.000 (R = 17.500, avgRj = 17.045)
+11 workstations
+Workstation 1: 1 2 7 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.500)
+Workstation 2: 3 26 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.500)
+Workstation 3: 4 6 9 -- W: 1, S: 2, T: 17.000, Rj: 17.000 (idle: 0.500)
+Workstation 4: 5 8 10 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.500)
+Workstation 5: 11 13 14 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.500)
+Workstation 6: 12 15 19 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.500)
+Workstation 7: 16 17 25 -- W: 2, S: 1, T: 35.000, Rj: 17.500 (idle: 0.000)
+Workstation 8: 18 22 23 -- W: 3, S: 1, T: 51.000, Rj: 17.000 (idle: 0.500)
+Workstation 9: 20 21 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.500)
+Workstation 10: 24 29 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.500)
+Workstation 11: 27 28 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.500)
+19 workers, 14 saved
+Wall time : 10.229s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 10]  
+Optimal idleTime = 10.833 (R = 16.500, avgRj = 15.667)
+13 workstations
+Workstation 1: 1 5 6 -- W: 3, S: 1, T: 49.000, Rj: 16.333 (idle: 0.167)
+Workstation 2: 2 12 -- W: 2, S: 1, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 3: 3 9 21 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 4: 4 23 25 -- W: 3, S: 1, T: 43.000, Rj: 14.333 (idle: 2.167)
+Workstation 5: 7 10 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.500)
+Workstation 6: 8 18 19 -- W: 2, S: 2, T: 26.000, Rj: 13.000 (idle: 3.500)
+Workstation 7: 11 26 30 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 8: 13 22 -- W: 2, S: 1, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 9: 14 17 20 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 10: 15 16 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 0.500)
+Workstation 11: 24 27 31 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 12: 28 29 32 -- W: 3, S: 2, T: 43.000, Rj: 14.333 (idle: 2.167)
+Workstation 13: 33 34 35 -- W: 3, S: 2, T: 44.000, Rj: 14.667 (idle: 1.833)
+31 workers, 20 saved
+Wall time : 15.219s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 10]  
+Optimal idleTime = 16.333 (R = 53.333, avgRj = 51.700)
+10 workstations
+Workstation 1: 1 2 24 -- W: 3, S: 2, T: 150.000, Rj: 50.000 (idle: 3.333)
+Workstation 2: 3 13 16 -- W: 3, S: 2, T: 149.000, Rj: 49.667 (idle: 3.667)
+Workstation 3: 4 17 27 -- W: 2, S: 2, T: 105.000, Rj: 52.500 (idle: 0.833)
+Workstation 4: 5 14 -- W: 1, S: 1, T: 53.000, Rj: 53.000 (idle: 0.333)
+Workstation 5: 6 11 15 -- W: 1, S: 2, T: 53.000, Rj: 53.000 (idle: 0.333)
+Workstation 6: 7 12 21 -- W: 1, S: 2, T: 53.000, Rj: 53.000 (idle: 0.333)
+Workstation 7: 8 9 22 -- W: 2, S: 2, T: 101.000, Rj: 50.500 (idle: 2.833)
+Workstation 8: 10 25 -- W: 3, S: 1, T: 160.000, Rj: 53.333 (idle: 0.000)
+Workstation 9: 18 20 28 -- W: 3, S: 2, T: 147.000, Rj: 49.000 (idle: 4.333)
+Workstation 10: 19 23 26 -- W: 1, S: 2, T: 53.000, Rj: 53.000 (idle: 0.333)
+20 workers, 18 saved
+Wall time : 10.886s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 10]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 2: 2 6 8 -- W: 3, S: 1, T: 10.000, Rj: 3.333 (idle: 0.667)
+Workstation 3: 4 10 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+12 workers, 5 saved
+Wall time : 3.686s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 10]  
+Optimal idleTime = 0.667 (R = 3.000, avgRj = 2.867)
+5 workstations
+Workstation 1: 1 2 -- W: 3, S: 0, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 2: 3 4 -- W: 3, S: 1, T: 9.000, Rj: 3.000 (idle: 0.000)
+Workstation 3: 5 8 -- W: 3, S: 1, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 4: 6 7 -- W: 2, S: 1, T: 6.000, Rj: 3.000 (idle: 0.000)
+Workstation 5: 9 -- W: 2, S: 0, T: 6.000, Rj: 3.000 (idle: 0.000)
+13 workers, 3 saved
+Wall time : 3.318s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 10]  
+Optimal idleTime = 450.667 (R = 466.667, avgRj = 432.000)
+13 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 1, T: 1330.000, Rj: 443.333 (idle: 23.333)
+Workstation 2: 2 6 8 -- W: 2, S: 1, T: 928.000, Rj: 464.000 (idle: 2.667)
+Workstation 3: 4 -- W: 3, S: 0, T: 1400.000, Rj: 466.667 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 1268.000, Rj: 422.667 (idle: 44.000)
+Workstation 5: 10 12 13 -- W: 3, S: 2, T: 1318.000, Rj: 439.333 (idle: 27.333)
+Workstation 6: 14 15 16 -- W: 3, S: 1, T: 1354.000, Rj: 451.333 (idle: 15.333)
+Workstation 7: 17 19 20 -- W: 3, S: 1, T: 1268.000, Rj: 422.667 (idle: 44.000)
+Workstation 8: 18 21 22 -- W: 3, S: 1, T: 1130.000, Rj: 376.667 (idle: 90.000)
+Workstation 9: 23 25 -- W: 2, S: 1, T: 926.000, Rj: 463.000 (idle: 3.667)
+Workstation 10: 24 27 -- W: 2, S: 1, T: 888.000, Rj: 444.000 (idle: 22.667)
+Workstation 11: 26 -- W: 2, S: 0, T: 858.000, Rj: 429.000 (idle: 37.667)
+Workstation 12: 28 29 30 -- W: 3, S: 0, T: 1018.000, Rj: 339.333 (idle: 127.333)
+Workstation 13: 31 32 -- W: 1, S: 1, T: 454.000, Rj: 454.000 (idle: 12.667)
+33 workers, 11 saved
+Wall time : 17.093s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 10]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.678s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 10]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.721s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 10]  
+Optimal idleTime = 2.500 (R = 7.000, avgRj = 6.643)
+7 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 1.000)
+Workstation 2: 2 5 7 -- W: 3, S: 2, T: 20.000, Rj: 6.667 (idle: 0.333)
+Workstation 3: 6 8 14 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 9 11 13 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 5: 10 12 15 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 16 17 20 -- W: 3, S: 1, T: 19.000, Rj: 6.333 (idle: 0.667)
+Workstation 7: 18 19 21 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+16 workers, 9 saved
+Wall time : 5.965s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 10]  
+Optimal idleTime = 0.500 (R = 7.000, avgRj = 6.944)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 8 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 7 -- W: 3, S: 2, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 9 11 13 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 5: 10 22 24 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 12 14 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 7: 15 19 21 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 8: 16 17 18 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 9: 23 25 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+18 workers, 12 saved
+Wall time : 9.024s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 10]  
+Optimal idleTime = 4.167 (R = 16.000, avgRj = 15.621)
+11 workstations
+Workstation 1: 1 5 6 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 2: 2 4 12 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 3: 3 16 20 -- W: 3, S: 1, T: 45.000, Rj: 15.000 (idle: 1.000)
+Workstation 4: 7 13 14 -- W: 2, S: 1, T: 31.000, Rj: 15.500 (idle: 0.500)
+Workstation 5: 8 9 21 -- W: 2, S: 2, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 6: 10 17 18 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 7: 11 19 22 -- W: 3, S: 1, T: 46.000, Rj: 15.333 (idle: 0.667)
+Workstation 8: 15 24 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 9: 23 25 26 -- W: 3, S: 1, T: 42.000, Rj: 14.000 (idle: 2.000)
+Workstation 10: 27 28 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 11: 29 30 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+21 workers, 14 saved
+Wall time : 11.179s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 11]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.785s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 11]  
+Optimal idleTime = 2.167 (R = 11.333, avgRj = 11.136)
+11 workstations
+Workstation 1: 1 2 7 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 2: 3 4 26 -- W: 2, S: 2, T: 22.000, Rj: 11.000 (idle: 0.333)
+Workstation 3: 5 8 10 -- W: 3, S: 2, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 4: 6 9 12 -- W: 2, S: 1, T: 22.000, Rj: 11.000 (idle: 0.333)
+Workstation 5: 11 21 -- W: 2, S: 1, T: 22.000, Rj: 11.000 (idle: 0.333)
+Workstation 6: 13 15 19 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.333)
+Workstation 7: 14 17 20 -- W: 3, S: 2, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 8: 16 18 27 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 9: 22 23 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 10: 24 29 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 11: 25 28 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.833)
+29 workers, 14 saved
+Wall time : 11.455s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 11]  
+Optimal idleTime = 18.833 (R = 22.000, avgRj = 20.431)
+12 workstations
+Workstation 1: 1 12 17 -- W: 3, S: 2, T: 61.000, Rj: 20.333 (idle: 1.667)
+Workstation 2: 2 15 -- W: 1, S: 1, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 3: 3 16 20 -- W: 3, S: 2, T: 63.000, Rj: 21.000 (idle: 1.000)
+Workstation 4: 4 11 30 -- W: 3, S: 1, T: 50.000, Rj: 16.667 (idle: 5.333)
+Workstation 5: 5 6 7 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 6: 8 10 14 -- W: 2, S: 2, T: 37.000, Rj: 18.500 (idle: 3.500)
+Workstation 7: 9 18 19 -- W: 2, S: 1, T: 43.000, Rj: 21.500 (idle: 0.500)
+Workstation 8: 13 33 35 -- W: 3, S: 2, T: 65.000, Rj: 21.667 (idle: 0.333)
+Workstation 9: 21 22 25 -- W: 1, S: 2, T: 21.000, Rj: 21.000 (idle: 1.000)
+Workstation 10: 23 31 32 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 11: 24 26 27 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 5.500)
+Workstation 12: 28 29 34 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 0.000)
+24 workers, 21 saved
+Wall time : 15.681s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 11]  
+Optimal idleTime = 19.500 (R = 76.000, avgRj = 74.050)
+10 workstations
+Workstation 1: 1 23 26 -- W: 1, S: 2, T: 76.000, Rj: 76.000 (idle: 0.000)
+Workstation 2: 2 8 9 -- W: 2, S: 1, T: 152.000, Rj: 76.000 (idle: 0.000)
+Workstation 3: 3 11 12 -- W: 1, S: 2, T: 73.000, Rj: 73.000 (idle: 3.000)
+Workstation 4: 4 10 21 -- W: 1, S: 2, T: 76.000, Rj: 76.000 (idle: 0.000)
+Workstation 5: 5 20 22 -- W: 1, S: 2, T: 76.000, Rj: 76.000 (idle: 0.000)
+Workstation 6: 6 13 16 -- W: 2, S: 2, T: 143.000, Rj: 71.500 (idle: 4.500)
+Workstation 7: 7 14 15 -- W: 1, S: 2, T: 74.000, Rj: 74.000 (idle: 2.000)
+Workstation 8: 17 25 -- W: 3, S: 1, T: 204.000, Rj: 68.000 (idle: 8.000)
+Workstation 9: 18 19 24 -- W: 1, S: 2, T: 76.000, Rj: 76.000 (idle: 0.000)
+Workstation 10: 27 28 -- W: 1, S: 1, T: 74.000, Rj: 74.000 (idle: 2.000)
+14 workers, 17 saved
+Wall time : 11.339s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 11]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 2: 2 4 6 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.333)
+Workstation 3: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 8 10 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.333)
+12 workers, 5 saved
+Wall time : 3.980s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 11]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 3.681s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 11]  
+Optimal idleTime = 429.333 (R = 466.667, avgRj = 430.889)
+12 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 1, T: 1330.000, Rj: 443.333 (idle: 23.333)
+Workstation 2: 2 6 8 -- W: 2, S: 1, T: 928.000, Rj: 464.000 (idle: 2.667)
+Workstation 3: 4 -- W: 3, S: 0, T: 1400.000, Rj: 466.667 (idle: 0.000)
+Workstation 4: 7 13 15 -- W: 3, S: 1, T: 1216.000, Rj: 405.333 (idle: 61.333)
+Workstation 5: 9 11 12 -- W: 3, S: 1, T: 1316.000, Rj: 438.667 (idle: 28.000)
+Workstation 6: 10 14 17 -- W: 3, S: 2, T: 1330.000, Rj: 443.333 (idle: 23.333)
+Workstation 7: 16 19 20 -- W: 3, S: 1, T: 1346.000, Rj: 448.667 (idle: 18.000)
+Workstation 8: 18 21 22 -- W: 3, S: 1, T: 1130.000, Rj: 376.667 (idle: 90.000)
+Workstation 9: 23 27 28 -- W: 3, S: 1, T: 1284.000, Rj: 428.000 (idle: 38.667)
+Workstation 10: 24 29 30 -- W: 3, S: 1, T: 1166.000, Rj: 388.667 (idle: 78.000)
+Workstation 11: 25 26 -- W: 3, S: 0, T: 1240.000, Rj: 413.333 (idle: 53.333)
+Workstation 12: 31 32 -- W: 1, S: 1, T: 454.000, Rj: 454.000 (idle: 12.667)
+33 workers, 11 saved
+Wall time : 15.905s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 11]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 4.424s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 11]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.958s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 11]  
+Optimal idleTime = 1.167 (R = 6.000, avgRj = 5.854)
+8 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 2: 2 5 6 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 3: 7 8 14 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 4: 9 10 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 5: 11 15 16 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.500)
+Workstation 6: 12 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 7: 17 19 20 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 18 21 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 6.687s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 11]  
+Optimal idleTime = 2.333 (R = 5.500, avgRj = 5.241)
+9 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 2: 4 5 -- W: 3, S: 0, T: 14.000, Rj: 4.667 (idle: 0.833)
+Workstation 3: 6 8 9 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 4: 7 12 15 -- W: 3, S: 1, T: 14.000, Rj: 4.667 (idle: 0.833)
+Workstation 5: 10 21 24 -- W: 3, S: 2, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 6: 11 13 14 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.000)
+Workstation 7: 16 18 20 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.000)
+Workstation 8: 17 23 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 9: 19 22 25 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.000)
+24 workers, 9 saved
+Wall time : 10.184s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 11]  
+Optimal idleTime = 4.000 (R = 12.000, avgRj = 11.636)
+11 workstations
+Workstation 1: 1 10 -- W: 1, S: 1, T: 12.000, Rj: 12.000 (idle: 0.000)
+Workstation 2: 2 5 12 -- W: 2, S: 2, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 3: 3 13 14 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 4: 4 15 25 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 5: 6 7 23 -- W: 3, S: 2, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 6: 8 17 -- W: 1, S: 1, T: 12.000, Rj: 12.000 (idle: 0.000)
+Workstation 7: 9 26 27 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 8: 11 28 29 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 9: 16 20 24 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 1.000)
+Workstation 10: 18 19 30 -- W: 3, S: 1, T: 30.000, Rj: 10.000 (idle: 2.000)
+Workstation 11: 21 22 -- W: 3, S: 1, T: 35.000, Rj: 11.667 (idle: 0.333)
+28 workers, 15 saved
+Wall time : 13.101s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 12]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.655s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 12]  
+Optimal idleTime = 2.000 (R = 13.667, avgRj = 13.467)
+10 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 2, T: 41.000, Rj: 13.667 (idle: 0.000)
+Workstation 2: 4 5 6 -- W: 2, S: 1, T: 27.000, Rj: 13.500 (idle: 0.167)
+Workstation 3: 7 8 26 -- W: 2, S: 2, T: 26.000, Rj: 13.000 (idle: 0.667)
+Workstation 4: 9 12 25 -- W: 2, S: 2, T: 26.000, Rj: 13.000 (idle: 0.667)
+Workstation 5: 10 11 15 -- W: 3, S: 2, T: 41.000, Rj: 13.667 (idle: 0.000)
+Workstation 6: 13 14 17 -- W: 2, S: 2, T: 27.000, Rj: 13.500 (idle: 0.167)
+Workstation 7: 16 19 27 -- W: 2, S: 1, T: 27.000, Rj: 13.500 (idle: 0.167)
+Workstation 8: 18 21 22 -- W: 2, S: 2, T: 27.000, Rj: 13.500 (idle: 0.167)
+Workstation 9: 20 23 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 0.000)
+Workstation 10: 24 28 29 -- W: 3, S: 2, T: 41.000, Rj: 13.667 (idle: 0.000)
+24 workers, 17 saved
+Wall time : 8.958s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 12]  
+Optimal idleTime = 18.167 (R = 22.000, avgRj = 20.486)
+12 workstations
+Workstation 1: 1 12 17 -- W: 3, S: 2, T: 61.000, Rj: 20.333 (idle: 1.667)
+Workstation 2: 2 19 -- W: 1, S: 1, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 3: 3 9 20 -- W: 3, S: 1, T: 56.000, Rj: 18.667 (idle: 3.333)
+Workstation 4: 4 24 27 -- W: 3, S: 1, T: 50.000, Rj: 16.667 (idle: 5.333)
+Workstation 5: 5 6 7 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 6: 8 10 18 -- W: 2, S: 2, T: 37.000, Rj: 18.500 (idle: 3.500)
+Workstation 7: 11 33 34 -- W: 3, S: 2, T: 65.000, Rj: 21.667 (idle: 0.333)
+Workstation 8: 13 14 15 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 0.000)
+Workstation 9: 16 21 25 -- W: 2, S: 2, T: 40.000, Rj: 20.000 (idle: 2.000)
+Workstation 10: 22 26 30 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 2.000)
+Workstation 11: 23 31 32 -- W: 1, S: 2, T: 22.000, Rj: 22.000 (idle: 0.000)
+Workstation 12: 28 29 35 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 0.000)
+24 workers, 21 saved
+Wall time : 15.889s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 12]  
+Optimal idleTime = 27.000 (R = 46.000, avgRj = 43.300)
+10 workstations
+Workstation 1: 1 19 26 -- W: 3, S: 2, T: 120.000, Rj: 40.000 (idle: 6.000)
+Workstation 2: 2 8 27 -- W: 3, S: 2, T: 123.000, Rj: 41.000 (idle: 5.000)
+Workstation 3: 3 15 16 -- W: 1, S: 2, T: 46.000, Rj: 46.000 (idle: 0.000)
+Workstation 4: 4 9 10 -- W: 2, S: 2, T: 90.000, Rj: 45.000 (idle: 1.000)
+Workstation 5: 5 6 25 -- W: 3, S: 2, T: 135.000, Rj: 45.000 (idle: 1.000)
+Workstation 6: 7 18 20 -- W: 2, S: 2, T: 92.000, Rj: 46.000 (idle: 0.000)
+Workstation 7: 11 12 17 -- W: 3, S: 2, T: 137.000, Rj: 45.667 (idle: 0.333)
+Workstation 8: 13 -- W: 3, S: 0, T: 108.000, Rj: 36.000 (idle: 10.000)
+Workstation 9: 14 23 28 -- W: 3, S: 2, T: 127.000, Rj: 42.333 (idle: 3.667)
+Workstation 10: 21 22 24 -- W: 1, S: 2, T: 46.000, Rj: 46.000 (idle: 0.000)
+24 workers, 18 saved
+Wall time : 12.706s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 12]  
+Optimal idleTime = 0.333 (R = 4.667, avgRj = 4.583)
+4 workstations
+Workstation 1: 1 4 5 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 2: 2 3 6 -- W: 2, S: 2, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 3: 7 8 10 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 4: 9 11 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+10 workers, 7 saved
+Wall time : 4.044s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 12]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 3.333s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 12]  
+Optimal idleTime = 429.333 (R = 466.667, avgRj = 430.889)
+12 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 1, T: 1330.000, Rj: 443.333 (idle: 23.333)
+Workstation 2: 2 6 8 -- W: 2, S: 1, T: 928.000, Rj: 464.000 (idle: 2.667)
+Workstation 3: 4 -- W: 3, S: 0, T: 1400.000, Rj: 466.667 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 1268.000, Rj: 422.667 (idle: 44.000)
+Workstation 5: 10 14 17 -- W: 3, S: 2, T: 1330.000, Rj: 443.333 (idle: 23.333)
+Workstation 6: 12 13 15 -- W: 3, S: 1, T: 1264.000, Rj: 421.333 (idle: 45.333)
+Workstation 7: 16 19 20 -- W: 3, S: 1, T: 1346.000, Rj: 448.667 (idle: 18.000)
+Workstation 8: 18 21 22 -- W: 3, S: 1, T: 1130.000, Rj: 376.667 (idle: 90.000)
+Workstation 9: 23 27 28 -- W: 3, S: 1, T: 1284.000, Rj: 428.000 (idle: 38.667)
+Workstation 10: 24 29 30 -- W: 3, S: 1, T: 1166.000, Rj: 388.667 (idle: 78.000)
+Workstation 11: 25 26 -- W: 3, S: 0, T: 1240.000, Rj: 413.333 (idle: 53.333)
+Workstation 12: 31 32 -- W: 1, S: 1, T: 454.000, Rj: 454.000 (idle: 12.667)
+33 workers, 11 saved
+Wall time : 15.301s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 12]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 4.220s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 12]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.898s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 12]  
+Optimal idleTime = 1.167 (R = 6.000, avgRj = 5.854)
+8 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 2: 4 5 6 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 7 8 14 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 4: 9 10 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 5: 11 15 16 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.500)
+Workstation 6: 12 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 7: 17 19 20 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 18 21 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 6.002s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 12]  
+Optimal idleTime = 2.833 (R = 7.000, avgRj = 6.685)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 8 -- W: 3, S: 1, T: 20.000, Rj: 6.667 (idle: 0.333)
+Workstation 4: 7 9 12 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 5: 10 14 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 11 13 15 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 7: 16 17 23 -- W: 3, S: 1, T: 19.000, Rj: 6.333 (idle: 0.667)
+Workstation 8: 18 24 25 -- W: 3, S: 1, T: 17.000, Rj: 5.667 (idle: 1.333)
+Workstation 9: 19 21 22 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+19 workers, 11 saved
+Wall time : 8.563s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 12]  
+Optimal idleTime = 4.000 (R = 12.000, avgRj = 11.636)
+11 workstations
+Workstation 1: 1 5 11 -- W: 2, S: 2, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 2: 2 3 16 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 3: 4 22 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 4: 6 15 21 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 5: 7 8 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 6: 9 26 27 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 7: 10 12 13 -- W: 2, S: 2, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 8: 14 20 24 -- W: 3, S: 1, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 9: 17 23 25 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 10: 18 29 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 11: 19 28 30 -- W: 3, S: 1, T: 27.000, Rj: 9.000 (idle: 3.000)
+28 workers, 15 saved
+Wall time : 11.439s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 13]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.580s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 13]  
+Optimal idleTime = 2.000 (R = 11.333, avgRj = 11.152)
+11 workstations
+Workstation 1: 1 2 7 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 2: 3 4 25 -- W: 3, S: 2, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 3: 5 8 10 -- W: 3, S: 2, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 4: 6 9 12 -- W: 2, S: 1, T: 22.000, Rj: 11.000 (idle: 0.333)
+Workstation 5: 11 21 -- W: 2, S: 1, T: 22.000, Rj: 11.000 (idle: 0.333)
+Workstation 6: 13 26 -- W: 1, S: 1, T: 11.000, Rj: 11.000 (idle: 0.333)
+Workstation 7: 14 17 20 -- W: 3, S: 2, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 8: 15 19 27 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.000)
+Workstation 9: 16 18 22 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.333)
+Workstation 10: 23 28 -- W: 3, S: 1, T: 32.000, Rj: 10.667 (idle: 0.667)
+Workstation 11: 24 29 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 0.000)
+29 workers, 14 saved
+Wall time : 11.101s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 13]  
+Optimal idleTime = 15.500 (R = 16.333, avgRj = 15.226)
+14 workstations
+Workstation 1: 1 5 6 -- W: 3, S: 1, T: 49.000, Rj: 16.333 (idle: 0.000)
+Workstation 2: 2 3 24 -- W: 2, S: 2, T: 31.000, Rj: 15.500 (idle: 0.833)
+Workstation 3: 4 8 30 -- W: 2, S: 2, T: 32.000, Rj: 16.000 (idle: 0.333)
+Workstation 4: 7 12 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.333)
+Workstation 5: 9 25 26 -- W: 2, S: 2, T: 32.000, Rj: 16.000 (idle: 0.333)
+Workstation 6: 10 18 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.333)
+Workstation 7: 11 27 34 -- W: 2, S: 2, T: 30.000, Rj: 15.000 (idle: 1.333)
+Workstation 8: 13 31 32 -- W: 2, S: 2, T: 29.000, Rj: 14.500 (idle: 1.833)
+Workstation 9: 14 15 19 -- W: 3, S: 2, T: 40.000, Rj: 13.333 (idle: 3.000)
+Workstation 10: 16 21 22 -- W: 3, S: 1, T: 45.000, Rj: 15.000 (idle: 1.333)
+Workstation 11: 17 20 -- W: 2, S: 1, T: 31.000, Rj: 15.500 (idle: 0.833)
+Workstation 12: 23 -- W: 1, S: 0, T: 16.000, Rj: 16.000 (idle: 0.333)
+Workstation 13: 28 -- W: 3, S: 0, T: 40.000, Rj: 13.333 (idle: 3.000)
+Workstation 14: 29 33 35 -- W: 3, S: 2, T: 44.000, Rj: 14.667 (idle: 1.667)
+32 workers, 19 saved
+Wall time : 18.581s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 13]  
+Optimal idleTime = 14.000 (R = 59.000, avgRj = 57.600)
+10 workstations
+Workstation 1: 1 3 8 -- W: 3, S: 2, T: 165.000, Rj: 55.000 (idle: 4.000)
+Workstation 2: 2 6 9 -- W: 2, S: 1, T: 117.000, Rj: 58.500 (idle: 0.500)
+Workstation 3: 4 10 -- W: 1, S: 1, T: 59.000, Rj: 59.000 (idle: 0.000)
+Workstation 4: 5 13 18 -- W: 2, S: 2, T: 117.000, Rj: 58.500 (idle: 0.500)
+Workstation 5: 7 11 24 -- W: 1, S: 2, T: 59.000, Rj: 59.000 (idle: 0.000)
+Workstation 6: 12 17 -- W: 2, S: 1, T: 116.000, Rj: 58.000 (idle: 1.000)
+Workstation 7: 14 15 27 -- W: 1, S: 2, T: 59.000, Rj: 59.000 (idle: 0.000)
+Workstation 8: 16 23 25 -- W: 2, S: 2, T: 118.000, Rj: 59.000 (idle: 0.000)
+Workstation 9: 19 22 26 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 1.000)
+Workstation 10: 20 21 28 -- W: 3, S: 2, T: 156.000, Rj: 52.000 (idle: 7.000)
+18 workers, 17 saved
+Wall time : 13.218s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 13]  
+Optimal idleTime = 0.333 (R = 4.667, avgRj = 4.583)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 2: 3 4 6 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 3: 7 8 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 4: 9 10 11 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+10 workers, 7 saved
+Wall time : 4.030s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 13]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 3.648s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 13]  
+Optimal idleTime = 253.667 (R = 543.000, avgRj = 521.861)
+12 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 1, T: 1086.000, Rj: 543.000 (idle: 0.000)
+Workstation 2: 3 -- W: 1, S: 0, T: 520.000, Rj: 520.000 (idle: 23.000)
+Workstation 3: 4 6 -- W: 3, S: 1, T: 1596.000, Rj: 532.000 (idle: 11.000)
+Workstation 4: 7 20 -- W: 1, S: 1, T: 538.000, Rj: 538.000 (idle: 5.000)
+Workstation 5: 8 15 16 -- W: 3, S: 1, T: 1608.000, Rj: 536.000 (idle: 7.000)
+Workstation 6: 9 10 11 -- W: 3, S: 1, T: 1566.000, Rj: 522.000 (idle: 21.000)
+Workstation 7: 12 13 14 -- W: 2, S: 2, T: 1008.000, Rj: 504.000 (idle: 39.000)
+Workstation 8: 17 18 19 -- W: 3, S: 2, T: 1622.000, Rj: 540.667 (idle: 2.333)
+Workstation 9: 21 22 24 -- W: 2, S: 1, T: 952.000, Rj: 476.000 (idle: 67.000)
+Workstation 10: 23 31 32 -- W: 2, S: 2, T: 998.000, Rj: 499.000 (idle: 44.000)
+Workstation 11: 25 26 27 -- W: 3, S: 1, T: 1628.000, Rj: 542.667 (idle: 0.333)
+Workstation 12: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 34.000)
+27 workers, 14 saved
+Wall time : 15.396s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 13]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.756s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 13]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.900s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 13]  
+Optimal idleTime = 1.000 (R = 6.000, avgRj = 5.889)
+9 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 2: 2 16 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 5 7 -- W: 3, S: 1, T: 17.000, Rj: 5.667 (idle: 0.333)
+Workstation 4: 6 8 9 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 5: 10 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 11 14 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 7: 12 15 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 17 19 20 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 9: 18 21 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 7.062s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 13]  
+Optimal idleTime = 2.833 (R = 7.000, avgRj = 6.685)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 8 -- W: 3, S: 1, T: 20.000, Rj: 6.667 (idle: 0.333)
+Workstation 4: 7 9 12 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 5: 10 14 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 11 13 15 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 7: 16 17 18 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 8: 19 21 22 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 9: 23 24 25 -- W: 3, S: 1, T: 15.000, Rj: 5.000 (idle: 2.000)
+19 workers, 11 saved
+Wall time : 8.931s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 13]  
+Optimal idleTime = 4.333 (R = 14.000, avgRj = 13.606)
+11 workstations
+Workstation 1: 1 5 10 -- W: 1, S: 2, T: 14.000, Rj: 14.000 (idle: 0.000)
+Workstation 2: 2 6 12 -- W: 2, S: 2, T: 28.000, Rj: 14.000 (idle: 0.000)
+Workstation 3: 3 7 15 -- W: 3, S: 1, T: 42.000, Rj: 14.000 (idle: 0.000)
+Workstation 4: 4 13 14 -- W: 2, S: 1, T: 27.000, Rj: 13.500 (idle: 0.500)
+Workstation 5: 8 9 25 -- W: 2, S: 2, T: 28.000, Rj: 14.000 (idle: 0.000)
+Workstation 6: 11 21 24 -- W: 3, S: 1, T: 42.000, Rj: 14.000 (idle: 0.000)
+Workstation 7: 16 17 20 -- W: 2, S: 2, T: 28.000, Rj: 14.000 (idle: 0.000)
+Workstation 8: 18 23 26 -- W: 3, S: 1, T: 35.000, Rj: 11.667 (idle: 2.333)
+Workstation 9: 19 28 30 -- W: 2, S: 2, T: 27.000, Rj: 13.500 (idle: 0.500)
+Workstation 10: 22 -- W: 1, S: 0, T: 14.000, Rj: 14.000 (idle: 0.000)
+Workstation 11: 27 29 -- W: 3, S: 0, T: 39.000, Rj: 13.000 (idle: 1.000)
+24 workers, 14 saved
+Wall time : 10.522s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 14]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.702s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 14]  
+Optimal idleTime = 4.000 (R = 16.000, avgRj = 15.600)
+10 workstations
+Workstation 1: 1 3 19 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 2: 2 12 15 -- W: 3, S: 1, T: 43.000, Rj: 14.333 (idle: 1.667)
+Workstation 3: 4 6 21 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 4: 5 8 14 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 5: 7 9 10 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 6: 11 18 22 -- W: 3, S: 2, T: 47.000, Rj: 15.667 (idle: 0.333)
+Workstation 7: 13 16 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 8: 17 20 26 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 9: 23 25 28 -- W: 3, S: 1, T: 46.000, Rj: 15.333 (idle: 0.667)
+Workstation 10: 24 27 29 -- W: 3, S: 1, T: 44.000, Rj: 14.667 (idle: 1.333)
+21 workers, 13 saved
+Wall time : 11.826s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 14]  
+Optimal idleTime = 10.833 (R = 16.500, avgRj = 15.667)
+13 workstations
+Workstation 1: 1 5 6 -- W: 3, S: 1, T: 49.000, Rj: 16.333 (idle: 0.167)
+Workstation 2: 2 12 -- W: 2, S: 1, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 3: 3 4 21 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 4: 7 10 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.500)
+Workstation 5: 8 18 19 -- W: 2, S: 2, T: 26.000, Rj: 13.000 (idle: 3.500)
+Workstation 6: 9 23 25 -- W: 3, S: 1, T: 43.000, Rj: 14.333 (idle: 2.167)
+Workstation 7: 11 22 -- W: 2, S: 1, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 8: 13 30 31 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 9: 14 17 20 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 10: 15 16 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 0.500)
+Workstation 11: 24 26 27 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 12: 28 29 32 -- W: 3, S: 2, T: 43.000, Rj: 14.333 (idle: 2.167)
+Workstation 13: 33 34 35 -- W: 3, S: 2, T: 44.000, Rj: 14.667 (idle: 1.833)
+31 workers, 20 saved
+Wall time : 17.509s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 14]  
+Optimal idleTime = 10.167 (R = 36.333, avgRj = 35.317)
+10 workstations
+Workstation 1: 1 21 24 -- W: 3, S: 1, T: 108.000, Rj: 36.000 (idle: 0.333)
+Workstation 2: 2 6 7 -- W: 3, S: 1, T: 103.000, Rj: 34.333 (idle: 2.000)
+Workstation 3: 3 18 20 -- W: 3, S: 1, T: 108.000, Rj: 36.000 (idle: 0.333)
+Workstation 4: 4 8 26 -- W: 2, S: 2, T: 71.000, Rj: 35.500 (idle: 0.833)
+Workstation 5: 5 13 -- W: 3, S: 1, T: 109.000, Rj: 36.333 (idle: 0.000)
+Workstation 6: 9 10 12 -- W: 3, S: 1, T: 103.000, Rj: 34.333 (idle: 2.000)
+Workstation 7: 11 15 28 -- W: 3, S: 1, T: 98.000, Rj: 32.667 (idle: 3.667)
+Workstation 8: 14 19 22 -- W: 3, S: 2, T: 107.000, Rj: 35.667 (idle: 0.667)
+Workstation 9: 16 17 23 -- W: 3, S: 2, T: 108.000, Rj: 36.000 (idle: 0.333)
+Workstation 10: 25 27 -- W: 3, S: 1, T: 109.000, Rj: 36.333 (idle: 0.000)
+29 workers, 13 saved
+Wall time : 11.632s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 14]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 2 6 -- W: 3, S: 1, T: 10.000, Rj: 3.333 (idle: 0.667)
+Workstation 2: 3 4 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 3: 5 8 10 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+12 workers, 5 saved
+Wall time : 4.062s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 14]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 3.426s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 14]  
+Optimal idleTime = 422.667 (R = 510.000, avgRj = 474.778)
+12 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 1, T: 1330.000, Rj: 443.333 (idle: 66.667)
+Workstation 2: 2 6 -- W: 1, S: 1, T: 472.000, Rj: 472.000 (idle: 38.000)
+Workstation 3: 4 -- W: 3, S: 0, T: 1400.000, Rj: 466.667 (idle: 43.333)
+Workstation 4: 7 18 21 -- W: 2, S: 2, T: 992.000, Rj: 496.000 (idle: 14.000)
+Workstation 5: 8 9 11 -- W: 3, S: 1, T: 1510.000, Rj: 503.333 (idle: 6.667)
+Workstation 6: 10 16 20 -- W: 3, S: 2, T: 1530.000, Rj: 510.000 (idle: 0.000)
+Workstation 7: 12 13 14 -- W: 2, S: 2, T: 1008.000, Rj: 504.000 (idle: 6.000)
+Workstation 8: 15 17 19 -- W: 3, S: 1, T: 1402.000, Rj: 467.333 (idle: 42.667)
+Workstation 9: 22 24 25 -- W: 3, S: 0, T: 1234.000, Rj: 411.333 (idle: 98.667)
+Workstation 10: 23 31 32 -- W: 2, S: 2, T: 998.000, Rj: 499.000 (idle: 11.000)
+Workstation 11: 26 27 -- W: 3, S: 0, T: 1246.000, Rj: 415.333 (idle: 94.667)
+Workstation 12: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 1.000)
+30 workers, 13 saved
+Wall time : 17.373s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 14]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 4.050s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 14]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 4.140s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 14]  
+Optimal idleTime = 2.333 (R = 6.500, avgRj = 6.208)
+8 workstations
+Workstation 1: 1 3 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.000)
+Workstation 2: 2 4 5 -- W: 3, S: 1, T: 17.000, Rj: 5.667 (idle: 0.833)
+Workstation 3: 6 7 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.500)
+Workstation 4: 8 9 12 -- W: 2, S: 2, T: 13.000, Rj: 6.500 (idle: 0.000)
+Workstation 5: 10 15 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.500)
+Workstation 6: 11 14 21 -- W: 2, S: 2, T: 13.000, Rj: 6.500 (idle: 0.000)
+Workstation 7: 13 16 18 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.000)
+Workstation 8: 17 19 20 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.500)
+17 workers, 10 saved
+Wall time : 7.061s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 14]  
+Optimal idleTime = 0.500 (R = 7.000, avgRj = 6.944)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 8 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 7 -- W: 3, S: 2, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 9 11 13 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 5: 10 17 21 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 12 14 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 7: 15 19 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 8: 16 23 24 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 9: 18 22 25 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+18 workers, 12 saved
+Wall time : 9.918s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 14]  
+Optimal idleTime = 4.000 (R = 16.000, avgRj = 15.636)
+11 workstations
+Workstation 1: 1 5 6 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 2: 2 4 12 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 3: 3 7 13 -- W: 3, S: 1, T: 38.000, Rj: 12.667 (idle: 3.333)
+Workstation 4: 8 14 16 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 5: 9 11 25 -- W: 2, S: 2, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 6: 10 17 18 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 7: 15 22 26 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 8: 19 21 24 -- W: 3, S: 2, T: 46.000, Rj: 15.333 (idle: 0.667)
+Workstation 9: 20 -- W: 1, S: 0, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 10: 23 27 28 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 0.000)
+Workstation 11: 29 30 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+21 workers, 14 saved
+Wall time : 13.147s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 15]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.400s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 15]  
+Optimal idleTime = 5.833 (R = 15.333, avgRj = 14.750)
+10 workstations
+Workstation 1: 1 3 4 -- W: 2, S: 1, T: 27.000, Rj: 13.500 (idle: 1.833)
+Workstation 2: 2 9 13 -- W: 2, S: 2, T: 30.000, Rj: 15.000 (idle: 0.333)
+Workstation 3: 5 7 12 -- W: 2, S: 1, T: 30.000, Rj: 15.000 (idle: 0.333)
+Workstation 4: 6 14 21 -- W: 1, S: 2, T: 15.000, Rj: 15.000 (idle: 0.333)
+Workstation 5: 8 11 16 -- W: 3, S: 2, T: 44.000, Rj: 14.667 (idle: 0.667)
+Workstation 6: 10 15 19 -- W: 2, S: 1, T: 30.000, Rj: 15.000 (idle: 0.333)
+Workstation 7: 17 25 26 -- W: 2, S: 1, T: 30.000, Rj: 15.000 (idle: 0.333)
+Workstation 8: 18 20 22 -- W: 3, S: 2, T: 42.000, Rj: 14.000 (idle: 1.333)
+Workstation 9: 23 24 28 -- W: 3, S: 1, T: 46.000, Rj: 15.333 (idle: 0.000)
+Workstation 10: 27 29 -- W: 2, S: 1, T: 30.000, Rj: 15.000 (idle: 0.333)
+22 workers, 14 saved
+Wall time : 8.762s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 15]  
+Optimal idleTime = 14.667 (R = 15.000, avgRj = 13.952)
+14 workstations
+Workstation 1: 1 5 17 -- W: 3, S: 1, T: 37.000, Rj: 12.333 (idle: 2.667)
+Workstation 2: 2 24 32 -- W: 2, S: 2, T: 27.000, Rj: 13.500 (idle: 1.500)
+Workstation 3: 3 13 34 -- W: 2, S: 2, T: 30.000, Rj: 15.000 (idle: 0.000)
+Workstation 4: 4 11 -- W: 3, S: 1, T: 45.000, Rj: 15.000 (idle: 0.000)
+Workstation 5: 6 10 -- W: 3, S: 0, T: 44.000, Rj: 14.667 (idle: 0.333)
+Workstation 6: 7 12 14 -- W: 3, S: 1, T: 34.000, Rj: 11.333 (idle: 3.667)
+Workstation 7: 8 30 31 -- W: 1, S: 2, T: 15.000, Rj: 15.000 (idle: 0.000)
+Workstation 8: 9 23 -- W: 3, S: 1, T: 38.000, Rj: 12.667 (idle: 2.333)
+Workstation 9: 15 18 19 -- W: 3, S: 2, T: 40.000, Rj: 13.333 (idle: 1.667)
+Workstation 10: 16 21 22 -- W: 3, S: 1, T: 45.000, Rj: 15.000 (idle: 0.000)
+Workstation 11: 20 -- W: 2, S: 0, T: 29.000, Rj: 14.500 (idle: 0.500)
+Workstation 12: 25 26 27 -- W: 1, S: 2, T: 15.000, Rj: 15.000 (idle: 0.000)
+Workstation 13: 28 -- W: 3, S: 0, T: 40.000, Rj: 13.333 (idle: 1.667)
+Workstation 14: 29 33 35 -- W: 3, S: 2, T: 44.000, Rj: 14.667 (idle: 0.333)
+35 workers, 17 saved
+Wall time : 17.526s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 15]  
+Optimal idleTime = 14.167 (R = 39.500, avgRj = 38.083)
+10 workstations
+Workstation 1: 1 5 22 -- W: 2, S: 2, T: 79.000, Rj: 39.500 (idle: 0.000)
+Workstation 2: 2 16 19 -- W: 3, S: 2, T: 114.000, Rj: 38.000 (idle: 1.500)
+Workstation 3: 3 10 12 -- W: 3, S: 1, T: 105.000, Rj: 35.000 (idle: 4.500)
+Workstation 4: 4 14 24 -- W: 2, S: 2, T: 79.000, Rj: 39.500 (idle: 0.000)
+Workstation 5: 6 11 20 -- W: 3, S: 1, T: 115.000, Rj: 38.333 (idle: 1.167)
+Workstation 6: 7 17 -- W: 3, S: 1, T: 114.000, Rj: 38.000 (idle: 1.500)
+Workstation 7: 8 9 21 -- W: 3, S: 1, T: 110.000, Rj: 36.667 (idle: 2.833)
+Workstation 8: 13 23 -- W: 3, S: 1, T: 111.000, Rj: 37.000 (idle: 2.500)
+Workstation 9: 15 27 28 -- W: 2, S: 2, T: 79.000, Rj: 39.500 (idle: 0.000)
+Workstation 10: 18 25 26 -- W: 3, S: 2, T: 118.000, Rj: 39.333 (idle: 0.167)
+27 workers, 15 saved
+Wall time : 10.809s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 15]  
+Optimal idleTime = 0.333 (R = 4.667, avgRj = 4.583)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 2: 3 4 6 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 3: 7 8 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 4: 9 10 11 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+10 workers, 7 saved
+Wall time : 3.763s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 15]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 3.500s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 15]  
+Optimal idleTime = 598.000 (R = 538.000, avgRj = 492.000)
+13 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 0, T: 1330.000, Rj: 443.333 (idle: 94.667)
+Workstation 2: 2 6 -- W: 1, S: 1, T: 472.000, Rj: 472.000 (idle: 66.000)
+Workstation 3: 4 14 -- W: 3, S: 1, T: 1602.000, Rj: 534.000 (idle: 4.000)
+Workstation 4: 7 20 -- W: 1, S: 1, T: 538.000, Rj: 538.000 (idle: 0.000)
+Workstation 5: 8 18 21 -- W: 3, S: 1, T: 1234.000, Rj: 411.333 (idle: 126.667)
+Workstation 6: 9 11 12 -- W: 3, S: 1, T: 1316.000, Rj: 438.667 (idle: 99.333)
+Workstation 7: 10 13 -- W: 2, S: 1, T: 1056.000, Rj: 528.000 (idle: 10.000)
+Workstation 8: 15 17 -- W: 2, S: 1, T: 1074.000, Rj: 537.000 (idle: 1.000)
+Workstation 9: 16 19 -- W: 2, S: 1, T: 1022.000, Rj: 511.000 (idle: 27.000)
+Workstation 10: 22 25 26 -- W: 3, S: 1, T: 1592.000, Rj: 530.667 (idle: 7.333)
+Workstation 11: 23 27 -- W: 2, S: 1, T: 932.000, Rj: 466.000 (idle: 72.000)
+Workstation 12: 24 31 32 -- W: 2, S: 1, T: 954.000, Rj: 477.000 (idle: 61.000)
+Workstation 13: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 29.000)
+29 workers, 12 saved
+Wall time : 23.673s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 15]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 4.127s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 15]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 4.135s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 15]  
+Optimal idleTime = 1.667 (R = 6.333, avgRj = 6.125)
+8 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.333)
+Workstation 2: 2 5 21 -- W: 3, S: 2, T: 19.000, Rj: 6.333 (idle: 0.000)
+Workstation 3: 6 7 8 -- W: 3, S: 2, T: 19.000, Rj: 6.333 (idle: 0.000)
+Workstation 4: 9 10 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.333)
+Workstation 5: 11 14 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.333)
+Workstation 6: 12 15 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.333)
+Workstation 7: 13 18 19 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.333)
+Workstation 8: 16 17 20 -- W: 3, S: 2, T: 19.000, Rj: 6.333 (idle: 0.000)
+17 workers, 11 saved
+Wall time : 6.323s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 15]  
+Optimal idleTime = 0.500 (R = 7.000, avgRj = 6.944)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 8 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 7 -- W: 3, S: 2, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 9 11 13 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 5: 10 18 24 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 12 14 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 7: 15 19 21 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 8: 16 17 22 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 9: 23 25 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+18 workers, 12 saved
+Wall time : 8.998s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 15]  
+Optimal idleTime = 4.500 (R = 12.500, avgRj = 12.091)
+11 workstations
+Workstation 1: 1 2 4 -- W: 2, S: 1, T: 25.000, Rj: 12.500 (idle: 0.000)
+Workstation 2: 3 5 12 -- W: 3, S: 2, T: 36.000, Rj: 12.000 (idle: 0.500)
+Workstation 3: 6 7 13 -- W: 2, S: 2, T: 25.000, Rj: 12.500 (idle: 0.000)
+Workstation 4: 8 16 20 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.500)
+Workstation 5: 9 21 22 -- W: 3, S: 2, T: 36.000, Rj: 12.000 (idle: 0.500)
+Workstation 6: 10 14 15 -- W: 2, S: 1, T: 25.000, Rj: 12.500 (idle: 0.000)
+Workstation 7: 11 29 30 -- W: 3, S: 2, T: 30.000, Rj: 10.000 (idle: 2.500)
+Workstation 8: 17 23 24 -- W: 2, S: 2, T: 25.000, Rj: 12.500 (idle: 0.000)
+Workstation 9: 18 25 26 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.500)
+Workstation 10: 19 28 -- W: 2, S: 1, T: 25.000, Rj: 12.500 (idle: 0.000)
+Workstation 11: 27 -- W: 2, S: 0, T: 25.000, Rj: 12.500 (idle: 0.000)
+27 workers, 15 saved
+Wall time : 11.604s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 16]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.891s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 16]  
+Optimal idleTime = 3.000 (R = 16.500, avgRj = 16.200)
+10 workstations
+Workstation 1: 1 3 6 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.500)
+Workstation 2: 2 12 14 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 3: 4 5 8 -- W: 2, S: 1, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 4: 7 9 10 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.500)
+Workstation 5: 11 19 21 -- W: 2, S: 2, T: 32.000, Rj: 16.000 (idle: 0.500)
+Workstation 6: 13 16 18 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 7: 15 26 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.500)
+Workstation 8: 17 22 27 -- W: 2, S: 1, T: 33.000, Rj: 16.500 (idle: 0.000)
+Workstation 9: 20 23 28 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 0.500)
+Workstation 10: 24 25 29 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 0.500)
+20 workers, 14 saved
+Wall time : 10.527s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 16]  
+Optimal idleTime = 19.833 (R = 18.333, avgRj = 16.808)
+13 workstations
+Workstation 1: 1 5 -- W: 2, S: 1, T: 35.000, Rj: 17.500 (idle: 0.833)
+Workstation 2: 2 12 18 -- W: 2, S: 2, T: 35.000, Rj: 17.500 (idle: 0.833)
+Workstation 3: 3 10 19 -- W: 3, S: 2, T: 54.000, Rj: 18.000 (idle: 0.333)
+Workstation 4: 4 11 22 -- W: 3, S: 2, T: 55.000, Rj: 18.333 (idle: 0.000)
+Workstation 5: 6 7 17 -- W: 1, S: 2, T: 18.000, Rj: 18.000 (idle: 0.333)
+Workstation 6: 8 14 20 -- W: 2, S: 2, T: 36.000, Rj: 18.000 (idle: 0.333)
+Workstation 7: 9 21 25 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 1.833)
+Workstation 8: 13 30 31 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 1.833)
+Workstation 9: 15 16 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 2.333)
+Workstation 10: 23 32 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 1.333)
+Workstation 11: 24 26 27 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 1.833)
+Workstation 12: 28 34 -- W: 3, S: 1, T: 42.000, Rj: 14.000 (idle: 4.333)
+Workstation 13: 29 33 35 -- W: 3, S: 2, T: 44.000, Rj: 14.667 (idle: 3.667)
+29 workers, 22 saved
+Wall time : 15.777s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 16]  
+Optimal idleTime = 5.000 (R = 61.000, avgRj = 60.500)
+10 workstations
+Workstation 1: 1 19 23 -- W: 2, S: 2, T: 120.000, Rj: 60.000 (idle: 1.000)
+Workstation 2: 2 8 -- W: 2, S: 1, T: 121.000, Rj: 60.500 (idle: 0.500)
+Workstation 3: 3 21 28 -- W: 2, S: 2, T: 122.000, Rj: 61.000 (idle: 0.000)
+Workstation 4: 4 10 27 -- W: 1, S: 2, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 5: 5 14 16 -- W: 1, S: 2, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 6: 6 9 26 -- W: 1, S: 2, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 7: 7 17 22 -- W: 2, S: 2, T: 122.000, Rj: 61.000 (idle: 0.000)
+Workstation 8: 11 12 24 -- W: 1, S: 2, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 9: 13 15 18 -- W: 2, S: 2, T: 121.000, Rj: 60.500 (idle: 0.500)
+Workstation 10: 20 25 -- W: 3, S: 1, T: 174.000, Rj: 58.000 (idle: 3.000)
+17 workers, 18 saved
+Wall time : 13.657s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 16]  
+Optimal idleTime = 0.333 (R = 4.667, avgRj = 4.583)
+4 workstations
+Workstation 1: 1 4 5 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 2: 2 3 6 -- W: 2, S: 2, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 3: 7 8 10 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 4: 9 11 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+10 workers, 7 saved
+Wall time : 4.436s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 16]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 3.727s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 16]  
+Optimal idleTime = 253.667 (R = 543.000, avgRj = 521.861)
+12 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 1, T: 1086.000, Rj: 543.000 (idle: 0.000)
+Workstation 2: 3 -- W: 1, S: 0, T: 520.000, Rj: 520.000 (idle: 23.000)
+Workstation 3: 4 6 -- W: 3, S: 1, T: 1596.000, Rj: 532.000 (idle: 11.000)
+Workstation 4: 7 20 -- W: 1, S: 1, T: 538.000, Rj: 538.000 (idle: 5.000)
+Workstation 5: 8 15 16 -- W: 3, S: 1, T: 1608.000, Rj: 536.000 (idle: 7.000)
+Workstation 6: 9 10 11 -- W: 3, S: 1, T: 1566.000, Rj: 522.000 (idle: 21.000)
+Workstation 7: 12 13 14 -- W: 2, S: 2, T: 1008.000, Rj: 504.000 (idle: 39.000)
+Workstation 8: 17 18 19 -- W: 3, S: 2, T: 1622.000, Rj: 540.667 (idle: 2.333)
+Workstation 9: 21 22 24 -- W: 2, S: 1, T: 952.000, Rj: 476.000 (idle: 67.000)
+Workstation 10: 23 31 32 -- W: 2, S: 2, T: 998.000, Rj: 499.000 (idle: 44.000)
+Workstation 11: 25 26 27 -- W: 3, S: 1, T: 1628.000, Rj: 542.667 (idle: 0.333)
+Workstation 12: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 34.000)
+27 workers, 14 saved
+Wall time : 15.703s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 16]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.814s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 16]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.856s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 16]  
+Optimal idleTime = 1.167 (R = 6.000, avgRj = 5.854)
+8 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 2: 2 5 6 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 3: 7 8 14 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 4: 9 12 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 5: 10 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 11 15 16 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.500)
+Workstation 7: 17 19 20 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 18 21 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 5.967s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 16]  
+Optimal idleTime = 2.333 (R = 5.500, avgRj = 5.241)
+9 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 2: 4 5 -- W: 3, S: 0, T: 14.000, Rj: 4.667 (idle: 0.833)
+Workstation 3: 6 8 9 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 4: 7 12 15 -- W: 3, S: 1, T: 14.000, Rj: 4.667 (idle: 0.833)
+Workstation 5: 10 21 24 -- W: 3, S: 2, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 6: 11 17 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.167)
+Workstation 7: 13 14 20 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.000)
+Workstation 8: 16 18 23 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.000)
+Workstation 9: 19 22 25 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.000)
+24 workers, 9 saved
+Wall time : 8.892s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 16]  
+Optimal idleTime = 2.500 (R = 10.667, avgRj = 10.439)
+11 workstations
+Workstation 1: 1 5 21 -- W: 3, S: 1, T: 31.000, Rj: 10.333 (idle: 0.333)
+Workstation 2: 2 10 18 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.167)
+Workstation 3: 3 16 17 -- W: 3, S: 1, T: 31.000, Rj: 10.333 (idle: 0.333)
+Workstation 4: 4 6 23 -- W: 3, S: 1, T: 32.000, Rj: 10.667 (idle: 0.000)
+Workstation 5: 7 25 -- W: 3, S: 1, T: 31.000, Rj: 10.333 (idle: 0.333)
+Workstation 6: 8 9 26 -- W: 2, S: 1, T: 20.000, Rj: 10.000 (idle: 0.667)
+Workstation 7: 11 29 30 -- W: 3, S: 2, T: 30.000, Rj: 10.000 (idle: 0.667)
+Workstation 8: 12 13 14 -- W: 3, S: 2, T: 32.000, Rj: 10.667 (idle: 0.000)
+Workstation 9: 15 20 24 -- W: 3, S: 1, T: 32.000, Rj: 10.667 (idle: 0.000)
+Workstation 10: 19 22 -- W: 3, S: 1, T: 32.000, Rj: 10.667 (idle: 0.000)
+Workstation 11: 27 28 -- W: 3, S: 1, T: 32.000, Rj: 10.667 (idle: 0.000)
+31 workers, 13 saved
+Wall time : 10.536s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 17]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.300s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 17]  
+Optimal idleTime = 3.500 (R = 20.500, avgRj = 20.150)
+10 workstations
+Workstation 1: 1 2 3 -- W: 2, S: 1, T: 41.000, Rj: 20.500 (idle: 0.000)
+Workstation 2: 4 5 9 -- W: 1, S: 2, T: 19.000, Rj: 19.000 (idle: 1.500)
+Workstation 3: 6 8 25 -- W: 2, S: 1, T: 40.000, Rj: 20.000 (idle: 0.500)
+Workstation 4: 7 12 26 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 0.500)
+Workstation 5: 10 11 15 -- W: 2, S: 2, T: 41.000, Rj: 20.500 (idle: 0.000)
+Workstation 6: 13 14 16 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 0.500)
+Workstation 7: 17 18 27 -- W: 2, S: 1, T: 41.000, Rj: 20.500 (idle: 0.000)
+Workstation 8: 19 21 22 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 0.500)
+Workstation 9: 20 23 -- W: 2, S: 1, T: 41.000, Rj: 20.500 (idle: 0.000)
+Workstation 10: 24 28 29 -- W: 2, S: 1, T: 41.000, Rj: 20.500 (idle: 0.000)
+16 workers, 15 saved
+Wall time : 11.180s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 17]  
+Optimal idleTime = 21.833 (R = 20.000, avgRj = 18.321)
+13 workstations
+Workstation 1: 1 10 -- W: 3, S: 1, T: 59.000, Rj: 19.667 (idle: 0.333)
+Workstation 2: 2 23 32 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 0.000)
+Workstation 3: 3 24 27 -- W: 2, S: 2, T: 33.000, Rj: 16.500 (idle: 3.500)
+Workstation 4: 4 11 34 -- W: 3, S: 2, T: 47.000, Rj: 15.667 (idle: 4.333)
+Workstation 5: 5 6 -- W: 1, S: 1, T: 20.000, Rj: 20.000 (idle: 0.000)
+Workstation 6: 7 12 14 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 3.000)
+Workstation 7: 8 17 20 -- W: 2, S: 2, T: 36.000, Rj: 18.000 (idle: 2.000)
+Workstation 8: 9 13 26 -- W: 3, S: 2, T: 50.000, Rj: 16.667 (idle: 3.333)
+Workstation 9: 15 18 19 -- W: 2, S: 1, T: 40.000, Rj: 20.000 (idle: 0.000)
+Workstation 10: 16 21 25 -- W: 2, S: 2, T: 40.000, Rj: 20.000 (idle: 0.000)
+Workstation 11: 22 30 31 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 0.000)
+Workstation 12: 28 -- W: 2, S: 0, T: 40.000, Rj: 20.000 (idle: 0.000)
+Workstation 13: 29 33 35 -- W: 3, S: 1, T: 44.000, Rj: 14.667 (idle: 5.333)
+27 workers, 20 saved
+Wall time : 16.980s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 17]  
+Optimal idleTime = 6.333 (R = 61.000, avgRj = 60.367)
+10 workstations
+Workstation 1: 1 19 26 -- W: 2, S: 2, T: 120.000, Rj: 60.000 (idle: 1.000)
+Workstation 2: 2 5 8 -- W: 2, S: 2, T: 122.000, Rj: 61.000 (idle: 0.000)
+Workstation 3: 3 11 20 -- W: 2, S: 2, T: 121.000, Rj: 60.500 (idle: 0.500)
+Workstation 4: 4 14 23 -- W: 1, S: 2, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 5: 6 7 21 -- W: 1, S: 2, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 6: 9 22 24 -- W: 1, S: 2, T: 60.000, Rj: 60.000 (idle: 1.000)
+Workstation 7: 10 18 -- W: 1, S: 1, T: 61.000, Rj: 61.000 (idle: 0.000)
+Workstation 8: 12 15 17 -- W: 2, S: 2, T: 121.000, Rj: 60.500 (idle: 0.500)
+Workstation 9: 13 16 27 -- W: 2, S: 2, T: 118.000, Rj: 59.000 (idle: 2.000)
+Workstation 10: 25 28 -- W: 3, S: 1, T: 179.000, Rj: 59.667 (idle: 1.333)
+17 workers, 18 saved
+Wall time : 10.904s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 17]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 2: 2 6 8 -- W: 3, S: 1, T: 10.000, Rj: 3.333 (idle: 0.667)
+Workstation 3: 4 10 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+12 workers, 5 saved
+Wall time : 4.357s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 17]  
+Optimal idleTime = 0.667 (R = 3.000, avgRj = 2.867)
+5 workstations
+Workstation 1: 1 3 -- W: 3, S: 1, T: 9.000, Rj: 3.000 (idle: 0.000)
+Workstation 2: 2 4 -- W: 3, S: 0, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 3: 5 8 -- W: 3, S: 1, T: 8.000, Rj: 2.667 (idle: 0.333)
+Workstation 4: 6 7 -- W: 2, S: 1, T: 6.000, Rj: 3.000 (idle: 0.000)
+Workstation 5: 9 -- W: 2, S: 0, T: 6.000, Rj: 3.000 (idle: 0.000)
+13 workers, 3 saved
+Wall time : 3.690s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 17]  
+Optimal idleTime = 450.667 (R = 466.667, avgRj = 432.000)
+13 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 1, T: 1330.000, Rj: 443.333 (idle: 23.333)
+Workstation 2: 2 6 8 -- W: 2, S: 1, T: 928.000, Rj: 464.000 (idle: 2.667)
+Workstation 3: 4 -- W: 3, S: 0, T: 1400.000, Rj: 466.667 (idle: 0.000)
+Workstation 4: 7 10 13 -- W: 3, S: 2, T: 1270.000, Rj: 423.333 (idle: 43.333)
+Workstation 5: 9 11 12 -- W: 3, S: 1, T: 1316.000, Rj: 438.667 (idle: 28.000)
+Workstation 6: 14 15 16 -- W: 3, S: 1, T: 1354.000, Rj: 451.333 (idle: 15.333)
+Workstation 7: 17 19 20 -- W: 3, S: 1, T: 1268.000, Rj: 422.667 (idle: 44.000)
+Workstation 8: 18 21 22 -- W: 3, S: 1, T: 1130.000, Rj: 376.667 (idle: 90.000)
+Workstation 9: 23 25 -- W: 2, S: 1, T: 926.000, Rj: 463.000 (idle: 3.667)
+Workstation 10: 24 27 -- W: 2, S: 1, T: 888.000, Rj: 444.000 (idle: 22.667)
+Workstation 11: 26 -- W: 2, S: 0, T: 858.000, Rj: 429.000 (idle: 37.667)
+Workstation 12: 28 29 30 -- W: 3, S: 0, T: 1018.000, Rj: 339.333 (idle: 127.333)
+Workstation 13: 31 32 -- W: 1, S: 1, T: 454.000, Rj: 454.000 (idle: 12.667)
+33 workers, 11 saved
+Wall time : 17.119s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 17]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 4.029s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 17]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 4.105s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 17]  
+Optimal idleTime = 1.000 (R = 6.000, avgRj = 5.889)
+9 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 2: 2 16 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 5 7 -- W: 3, S: 1, T: 17.000, Rj: 5.667 (idle: 0.333)
+Workstation 4: 6 8 9 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 5: 10 15 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 11 14 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 7: 12 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 17 18 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 9: 19 20 21 -- W: 2, S: 2, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 7.334s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 17]  
+Optimal idleTime = 2.833 (R = 7.000, avgRj = 6.685)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 8 9 -- W: 3, S: 1, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 6 7 11 -- W: 3, S: 1, T: 15.000, Rj: 5.000 (idle: 2.000)
+Workstation 5: 10 12 13 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 14 20 21 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 7: 15 17 19 -- W: 3, S: 1, T: 20.000, Rj: 6.667 (idle: 0.333)
+Workstation 8: 16 23 24 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 9: 18 22 25 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+19 workers, 11 saved
+Wall time : 10.072s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 17]  
+Optimal idleTime = 4.000 (R = 12.000, avgRj = 11.636)
+11 workstations
+Workstation 1: 1 5 11 -- W: 2, S: 2, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 2: 2 3 16 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 3: 4 22 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 4: 6 15 21 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 0.000)
+Workstation 5: 7 8 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 6: 9 26 27 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 7: 10 12 13 -- W: 2, S: 2, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 8: 14 20 24 -- W: 3, S: 1, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 9: 17 23 25 -- W: 3, S: 2, T: 35.000, Rj: 11.667 (idle: 0.333)
+Workstation 10: 18 29 -- W: 2, S: 1, T: 24.000, Rj: 12.000 (idle: 0.000)
+Workstation 11: 19 28 30 -- W: 3, S: 1, T: 27.000, Rj: 9.000 (idle: 3.000)
+28 workers, 15 saved
+Wall time : 12.890s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 18]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 4.120s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 18]  
+Optimal idleTime = 4.000 (R = 16.000, avgRj = 15.600)
+10 workstations
+Workstation 1: 1 3 19 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 2: 2 6 12 -- W: 3, S: 1, T: 39.000, Rj: 13.000 (idle: 3.000)
+Workstation 3: 4 21 27 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 4: 5 8 14 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 5: 7 9 10 -- W: 1, S: 2, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 6: 11 16 18 -- W: 3, S: 2, T: 45.000, Rj: 15.000 (idle: 1.000)
+Workstation 7: 13 17 22 -- W: 2, S: 1, T: 32.000, Rj: 16.000 (idle: 0.000)
+Workstation 8: 15 26 -- W: 1, S: 1, T: 16.000, Rj: 16.000 (idle: 0.000)
+Workstation 9: 20 23 28 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 0.000)
+Workstation 10: 24 25 29 -- W: 3, S: 1, T: 48.000, Rj: 16.000 (idle: 0.000)
+21 workers, 13 saved
+Wall time : 11.806s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 18]  
+Optimal idleTime = 21.167 (R = 23.000, avgRj = 21.236)
+12 workstations
+Workstation 1: 1 10 17 -- W: 3, S: 2, T: 61.000, Rj: 20.333 (idle: 2.667)
+Workstation 2: 2 5 6 -- W: 1, S: 2, T: 23.000, Rj: 23.000 (idle: 0.000)
+Workstation 3: 3 20 21 -- W: 2, S: 2, T: 40.000, Rj: 20.000 (idle: 3.000)
+Workstation 4: 4 32 -- W: 1, S: 1, T: 23.000, Rj: 23.000 (idle: 0.000)
+Workstation 5: 7 14 15 -- W: 1, S: 2, T: 23.000, Rj: 23.000 (idle: 0.000)
+Workstation 6: 8 9 19 -- W: 2, S: 1, T: 46.000, Rj: 23.000 (idle: 0.000)
+Workstation 7: 11 28 34 -- W: 3, S: 1, T: 65.000, Rj: 21.667 (idle: 1.333)
+Workstation 8: 12 16 18 -- W: 3, S: 2, T: 61.000, Rj: 20.333 (idle: 2.667)
+Workstation 9: 13 25 26 -- W: 2, S: 1, T: 33.000, Rj: 16.500 (idle: 6.500)
+Workstation 10: 22 30 31 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 3.000)
+Workstation 11: 23 24 27 -- W: 2, S: 1, T: 44.000, Rj: 22.000 (idle: 1.000)
+Workstation 12: 29 33 35 -- W: 2, S: 2, T: 44.000, Rj: 22.000 (idle: 1.000)
+23 workers, 19 saved
+Wall time : 15.455s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 18]  
+Optimal idleTime = 7.500 (R = 58.000, avgRj = 57.250)
+10 workstations
+Workstation 1: 1 8 9 -- W: 3, S: 2, T: 163.000, Rj: 54.333 (idle: 3.667)
+Workstation 2: 2 13 15 -- W: 3, S: 2, T: 172.000, Rj: 57.333 (idle: 0.667)
+Workstation 3: 3 7 18 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 4: 4 14 -- W: 1, S: 1, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 5: 5 16 25 -- W: 2, S: 2, T: 116.000, Rj: 58.000 (idle: 0.000)
+Workstation 6: 6 20 24 -- W: 2, S: 2, T: 115.000, Rj: 57.500 (idle: 0.500)
+Workstation 7: 10 23 27 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 8: 11 12 21 -- W: 1, S: 2, T: 57.000, Rj: 57.000 (idle: 1.000)
+Workstation 9: 17 28 -- W: 3, S: 1, T: 169.000, Rj: 56.333 (idle: 1.667)
+Workstation 10: 19 22 26 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+18 workers, 18 saved
+Wall time : 11.621s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 18]  
+Optimal idleTime = 0.333 (R = 4.667, avgRj = 4.583)
+4 workstations
+Workstation 1: 1 4 5 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 2: 2 3 6 -- W: 2, S: 2, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 3: 7 8 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 4: 9 10 11 -- W: 3, S: 2, T: 14.000, Rj: 4.667 (idle: 0.000)
+10 workers, 7 saved
+Wall time : 4.152s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 18]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 3.928s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 18]  
+Optimal idleTime = 422.667 (R = 510.000, avgRj = 474.778)
+12 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 1, T: 1330.000, Rj: 443.333 (idle: 66.667)
+Workstation 2: 2 6 -- W: 1, S: 1, T: 472.000, Rj: 472.000 (idle: 38.000)
+Workstation 3: 4 -- W: 3, S: 0, T: 1400.000, Rj: 466.667 (idle: 43.333)
+Workstation 4: 7 18 21 -- W: 2, S: 2, T: 992.000, Rj: 496.000 (idle: 14.000)
+Workstation 5: 8 9 11 -- W: 3, S: 1, T: 1510.000, Rj: 503.333 (idle: 6.667)
+Workstation 6: 10 16 20 -- W: 3, S: 2, T: 1530.000, Rj: 510.000 (idle: 0.000)
+Workstation 7: 12 13 14 -- W: 2, S: 2, T: 1008.000, Rj: 504.000 (idle: 6.000)
+Workstation 8: 15 17 19 -- W: 3, S: 1, T: 1402.000, Rj: 467.333 (idle: 42.667)
+Workstation 9: 22 24 25 -- W: 3, S: 0, T: 1234.000, Rj: 411.333 (idle: 98.667)
+Workstation 10: 23 31 32 -- W: 2, S: 2, T: 998.000, Rj: 499.000 (idle: 11.000)
+Workstation 11: 26 27 -- W: 3, S: 0, T: 1246.000, Rj: 415.333 (idle: 94.667)
+Workstation 12: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 1.000)
+30 workers, 13 saved
+Wall time : 17.751s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 18]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 3.914s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 18]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 3.741s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 18]  
+Optimal idleTime = 1.167 (R = 6.000, avgRj = 5.854)
+8 workstations
+Workstation 1: 1 3 4 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 2: 2 5 6 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 3: 7 8 14 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 4: 9 12 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 5: 10 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 11 15 16 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.500)
+Workstation 7: 17 19 20 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 18 21 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 6.232s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 18]  
+Optimal idleTime = 2.833 (R = 7.000, avgRj = 6.685)
+9 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 8 -- W: 3, S: 1, T: 20.000, Rj: 6.667 (idle: 0.333)
+Workstation 4: 7 9 12 -- W: 2, S: 2, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 5: 10 14 20 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 11 13 15 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 7: 16 21 24 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 1.000)
+Workstation 8: 17 19 23 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 1.000)
+Workstation 9: 18 22 25 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+19 workers, 11 saved
+Wall time : 8.725s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 18]  
+Optimal idleTime = 4.000 (R = 14.000, avgRj = 13.600)
+10 workstations
+Workstation 1: 1 12 13 -- W: 2, S: 2, T: 28.000, Rj: 14.000 (idle: 0.000)
+Workstation 2: 2 3 16 -- W: 3, S: 1, T: 36.000, Rj: 12.000 (idle: 2.000)
+Workstation 3: 4 6 14 -- W: 2, S: 1, T: 28.000, Rj: 14.000 (idle: 0.000)
+Workstation 4: 5 17 18 -- W: 1, S: 2, T: 14.000, Rj: 14.000 (idle: 0.000)
+Workstation 5: 7 8 20 -- W: 3, S: 1, T: 40.000, Rj: 13.333 (idle: 0.667)
+Workstation 6: 9 10 15 -- W: 1, S: 2, T: 14.000, Rj: 14.000 (idle: 0.000)
+Workstation 7: 11 19 28 -- W: 3, S: 1, T: 39.000, Rj: 13.000 (idle: 1.000)
+Workstation 8: 21 22 24 -- W: 3, S: 1, T: 42.000, Rj: 14.000 (idle: 0.000)
+Workstation 9: 23 25 26 -- W: 3, S: 2, T: 42.000, Rj: 14.000 (idle: 0.000)
+Workstation 10: 27 29 30 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 0.333)
+24 workers, 14 saved
+Wall time : 9.799s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 19]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.558s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 19]  
+Optimal idleTime = 5.333 (R = 17.000, avgRj = 16.515)
+11 workstations
+Workstation 1: 1 2 7 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 2: 3 26 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 3: 4 6 9 -- W: 1, S: 2, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 4: 5 8 10 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 5: 11 13 14 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 6: 12 16 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 7: 15 19 27 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 8: 17 18 25 -- W: 3, S: 0, T: 45.000, Rj: 15.000 (idle: 2.000)
+Workstation 9: 20 21 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 10: 22 23 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 11: 24 28 29 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 3.333)
+20 workers, 13 saved
+Wall time : 9.735s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 19]  
+Optimal idleTime = 25.000 (R = 21.667, avgRj = 19.744)
+13 workstations
+Workstation 1: 1 10 -- W: 3, S: 1, T: 59.000, Rj: 19.667 (idle: 2.000)
+Workstation 2: 2 5 12 -- W: 2, S: 2, T: 39.000, Rj: 19.500 (idle: 2.167)
+Workstation 3: 3 16 17 -- W: 2, S: 2, T: 36.000, Rj: 18.000 (idle: 3.667)
+Workstation 4: 4 11 34 -- W: 3, S: 2, T: 47.000, Rj: 15.667 (idle: 6.000)
+Workstation 5: 6 7 8 -- W: 1, S: 2, T: 21.000, Rj: 21.000 (idle: 0.667)
+Workstation 6: 9 24 27 -- W: 3, S: 2, T: 50.000, Rj: 16.667 (idle: 5.000)
+Workstation 7: 13 28 29 -- W: 3, S: 2, T: 65.000, Rj: 21.667 (idle: 0.000)
+Workstation 8: 14 15 -- W: 1, S: 1, T: 21.000, Rj: 21.000 (idle: 0.667)
+Workstation 9: 18 19 -- W: 1, S: 1, T: 21.000, Rj: 21.000 (idle: 0.667)
+Workstation 10: 20 21 30 -- W: 2, S: 2, T: 40.000, Rj: 20.000 (idle: 1.667)
+Workstation 11: 22 25 26 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 1.667)
+Workstation 12: 23 31 -- W: 1, S: 1, T: 21.000, Rj: 21.000 (idle: 0.667)
+Workstation 13: 32 33 35 -- W: 2, S: 2, T: 43.000, Rj: 21.500 (idle: 0.167)
+25 workers, 22 saved
+Wall time : 19.587s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 19]  
+Optimal idleTime = 18.833 (R = 40.000, avgRj = 38.288)
+11 workstations
+Workstation 1: 1 5 22 -- W: 2, S: 2, T: 79.000, Rj: 39.500 (idle: 0.500)
+Workstation 2: 2 3 6 -- W: 3, S: 1, T: 119.000, Rj: 39.667 (idle: 0.333)
+Workstation 3: 4 10 11 -- W: 2, S: 2, T: 80.000, Rj: 40.000 (idle: 0.000)
+Workstation 4: 7 17 27 -- W: 3, S: 2, T: 116.000, Rj: 38.667 (idle: 1.333)
+Workstation 5: 8 9 -- W: 3, S: 0, T: 93.000, Rj: 31.000 (idle: 9.000)
+Workstation 6: 12 24 -- W: 1, S: 1, T: 40.000, Rj: 40.000 (idle: 0.000)
+Workstation 7: 13 23 26 -- W: 3, S: 2, T: 114.000, Rj: 38.000 (idle: 2.000)
+Workstation 8: 14 19 21 -- W: 3, S: 2, T: 116.000, Rj: 38.667 (idle: 1.333)
+Workstation 9: 15 16 20 -- W: 2, S: 2, T: 80.000, Rj: 40.000 (idle: 0.000)
+Workstation 10: 18 28 -- W: 2, S: 1, T: 80.000, Rj: 40.000 (idle: 0.000)
+Workstation 11: 25 -- W: 3, S: 0, T: 107.000, Rj: 35.667 (idle: 4.333)
+27 workers, 15 saved
+Wall time : 13.500s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 19]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 2: 2 6 8 -- W: 3, S: 1, T: 10.000, Rj: 3.333 (idle: 0.667)
+Workstation 3: 4 10 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+12 workers, 5 saved
+Wall time : 4.314s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 19]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 4.256s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 19]  
+Optimal idleTime = 253.667 (R = 543.000, avgRj = 521.861)
+12 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 1, T: 1086.000, Rj: 543.000 (idle: 0.000)
+Workstation 2: 3 -- W: 1, S: 0, T: 520.000, Rj: 520.000 (idle: 23.000)
+Workstation 3: 4 6 -- W: 3, S: 1, T: 1596.000, Rj: 532.000 (idle: 11.000)
+Workstation 4: 7 20 -- W: 1, S: 1, T: 538.000, Rj: 538.000 (idle: 5.000)
+Workstation 5: 8 15 16 -- W: 3, S: 1, T: 1608.000, Rj: 536.000 (idle: 7.000)
+Workstation 6: 9 10 11 -- W: 3, S: 1, T: 1566.000, Rj: 522.000 (idle: 21.000)
+Workstation 7: 12 13 14 -- W: 2, S: 2, T: 1008.000, Rj: 504.000 (idle: 39.000)
+Workstation 8: 17 18 19 -- W: 3, S: 2, T: 1622.000, Rj: 540.667 (idle: 2.333)
+Workstation 9: 21 22 24 -- W: 2, S: 1, T: 952.000, Rj: 476.000 (idle: 67.000)
+Workstation 10: 23 31 32 -- W: 2, S: 2, T: 998.000, Rj: 499.000 (idle: 44.000)
+Workstation 11: 25 26 27 -- W: 3, S: 1, T: 1628.000, Rj: 542.667 (idle: 0.333)
+Workstation 12: 28 29 30 -- W: 2, S: 1, T: 1018.000, Rj: 509.000 (idle: 34.000)
+27 workers, 14 saved
+Wall time : 16.360s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 19]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 4.312s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 19]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 4.252s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 19]  
+Optimal idleTime = 2.500 (R = 7.000, avgRj = 6.688)
+8 workstations
+Workstation 1: 1 2 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 14.000, Rj: 7.000 (idle: 0.000)
+Workstation 3: 5 6 7 -- W: 3, S: 2, T: 21.000, Rj: 7.000 (idle: 0.000)
+Workstation 4: 8 9 10 -- W: 2, S: 1, T: 13.000, Rj: 6.500 (idle: 0.500)
+Workstation 5: 11 12 14 -- W: 1, S: 2, T: 7.000, Rj: 7.000 (idle: 0.000)
+Workstation 6: 13 15 21 -- W: 3, S: 0, T: 17.000, Rj: 5.667 (idle: 1.333)
+Workstation 7: 16 17 20 -- W: 3, S: 1, T: 19.000, Rj: 6.333 (idle: 0.667)
+Workstation 8: 18 19 -- W: 1, S: 1, T: 7.000, Rj: 7.000 (idle: 0.000)
+16 workers, 9 saved
+Wall time : 6.497s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 19]  
+Optimal idleTime = 2.000 (R = 4.333, avgRj = 4.152)
+11 workstations
+Workstation 1: 1 -- W: 1, S: 0, T: 4.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 3: 4 8 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 4: 5 6 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 5: 7 11 12 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 6: 9 13 14 -- W: 3, S: 2, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 7: 10 24 25 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 8: 15 16 22 -- W: 3, S: 2, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 9: 17 -- W: 3, S: 0, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 10: 18 23 -- W: 2, S: 1, T: 8.000, Rj: 4.000 (idle: 0.333)
+Workstation 11: 19 20 21 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+30 workers, 11 saved
+Wall time : 11.401s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 19]  
+Optimal idleTime = 4.667 (R = 13.000, avgRj = 12.576)
+11 workstations
+Workstation 1: 1 13 -- W: 1, S: 1, T: 13.000, Rj: 13.000 (idle: 0.000)
+Workstation 2: 2 10 12 -- W: 2, S: 2, T: 26.000, Rj: 13.000 (idle: 0.000)
+Workstation 3: 3 6 14 -- W: 3, S: 1, T: 37.000, Rj: 12.333 (idle: 0.667)
+Workstation 4: 4 5 11 -- W: 2, S: 2, T: 26.000, Rj: 13.000 (idle: 0.000)
+Workstation 5: 7 16 17 -- W: 2, S: 2, T: 26.000, Rj: 13.000 (idle: 0.000)
+Workstation 6: 8 20 -- W: 2, S: 1, T: 26.000, Rj: 13.000 (idle: 0.000)
+Workstation 7: 9 21 25 -- W: 3, S: 2, T: 39.000, Rj: 13.000 (idle: 0.000)
+Workstation 8: 15 18 24 -- W: 2, S: 1, T: 26.000, Rj: 13.000 (idle: 0.000)
+Workstation 9: 19 28 30 -- W: 3, S: 1, T: 27.000, Rj: 9.000 (idle: 4.000)
+Workstation 10: 22 23 26 -- W: 3, S: 2, T: 39.000, Rj: 13.000 (idle: 0.000)
+Workstation 11: 27 29 -- W: 3, S: 1, T: 39.000, Rj: 13.000 (idle: 0.000)
+26 workers, 16 saved
+Wall time : 9.720s
+ 
+[FILE: Test-delta\Scholl-tests\Bowman-0.txt] [RUN: 20]  
+Optimal idleTime = 1.000 (R = 11.000, avgRj = 10.667)
+3 workstations
+Workstation 1: 1 2 4 -- W: 3, S: 1, T: 33.000, Rj: 11.000 (idle: 0.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+Workstation 3: 5 7 8 -- W: 2, S: 1, T: 21.000, Rj: 10.500 (idle: 0.500)
+7 workers, 3 saved
+Wall time : 3.454s
+ 
+[FILE: Test-delta\Scholl-tests\Buxey-0.txt] [RUN: 20]  
+Optimal idleTime = 5.333 (R = 17.000, avgRj = 16.515)
+11 workstations
+Workstation 1: 1 2 7 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 2: 3 26 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 3: 4 6 9 -- W: 1, S: 2, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 4: 5 8 10 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 5: 11 13 14 -- W: 2, S: 2, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 6: 12 16 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 7: 15 18 25 -- W: 3, S: 0, T: 45.000, Rj: 15.000 (idle: 2.000)
+Workstation 8: 17 19 27 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+Workstation 9: 20 21 -- W: 1, S: 1, T: 17.000, Rj: 17.000 (idle: 0.000)
+Workstation 10: 22 23 28 -- W: 3, S: 1, T: 41.000, Rj: 13.667 (idle: 3.333)
+Workstation 11: 24 29 -- W: 2, S: 1, T: 34.000, Rj: 17.000 (idle: 0.000)
+20 workers, 13 saved
+Wall time : 10.172s
+ 
+[FILE: Test-delta\Scholl-tests\Gunther-0.txt] [RUN: 20]  
+Optimal idleTime = 20.167 (R = 20.000, avgRj = 18.319)
+12 workstations
+Workstation 1: 1 5 17 -- W: 2, S: 2, T: 37.000, Rj: 18.500 (idle: 1.500)
+Workstation 2: 2 6 7 -- W: 1, S: 2, T: 19.000, Rj: 19.000 (idle: 1.000)
+Workstation 3: 3 8 12 -- W: 2, S: 2, T: 40.000, Rj: 20.000 (idle: 0.000)
+Workstation 4: 4 11 26 -- W: 3, S: 2, T: 50.000, Rj: 16.667 (idle: 3.333)
+Workstation 5: 9 10 14 -- W: 3, S: 2, T: 54.000, Rj: 18.000 (idle: 2.000)
+Workstation 6: 13 20 -- W: 3, S: 1, T: 52.000, Rj: 17.333 (idle: 2.667)
+Workstation 7: 15 18 19 -- W: 2, S: 1, T: 40.000, Rj: 20.000 (idle: 0.000)
+Workstation 8: 16 21 25 -- W: 2, S: 2, T: 40.000, Rj: 20.000 (idle: 0.000)
+Workstation 9: 22 30 31 -- W: 1, S: 2, T: 20.000, Rj: 20.000 (idle: 0.000)
+Workstation 10: 23 24 32 -- W: 2, S: 2, T: 40.000, Rj: 20.000 (idle: 0.000)
+Workstation 11: 27 33 34 -- W: 3, S: 1, T: 47.000, Rj: 15.667 (idle: 4.333)
+Workstation 12: 28 29 35 -- W: 3, S: 1, T: 44.000, Rj: 14.667 (idle: 5.333)
+27 workers, 20 saved
+Wall time : 21.501s
+ 
+[FILE: Test-delta\Scholl-tests\Heskia-0.txt] [RUN: 20]  
+Optimal idleTime = 7.500 (R = 58.000, avgRj = 57.250)
+10 workstations
+Workstation 1: 1 8 9 -- W: 3, S: 2, T: 163.000, Rj: 54.333 (idle: 3.667)
+Workstation 2: 2 13 15 -- W: 3, S: 2, T: 172.000, Rj: 57.333 (idle: 0.667)
+Workstation 3: 3 7 16 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 4: 4 14 -- W: 1, S: 1, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 5: 5 18 25 -- W: 2, S: 2, T: 116.000, Rj: 58.000 (idle: 0.000)
+Workstation 6: 6 20 24 -- W: 2, S: 2, T: 115.000, Rj: 57.500 (idle: 0.500)
+Workstation 7: 10 26 27 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+Workstation 8: 11 12 21 -- W: 1, S: 2, T: 57.000, Rj: 57.000 (idle: 1.000)
+Workstation 9: 17 28 -- W: 3, S: 1, T: 169.000, Rj: 56.333 (idle: 1.667)
+Workstation 10: 19 22 23 -- W: 1, S: 2, T: 58.000, Rj: 58.000 (idle: 0.000)
+18 workers, 18 saved
+Wall time : 10.984s
+ 
+[FILE: Test-delta\Scholl-tests\Jackson-0.txt] [RUN: 20]  
+Optimal idleTime = 0.667 (R = 4.000, avgRj = 3.833)
+4 workstations
+Workstation 1: 1 2 6 -- W: 3, S: 1, T: 10.000, Rj: 3.333 (idle: 0.667)
+Workstation 2: 3 4 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 3: 5 8 10 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.000)
+Workstation 4: 7 9 11 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.000)
+12 workers, 5 saved
+Wall time : 4.093s
+ 
+[FILE: Test-delta\Scholl-tests\Jaeschke-0.txt] [RUN: 20]  
+Optimal idleTime = 0.667 (R = 4.333, avgRj = 4.111)
+3 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.333)
+Workstation 2: 4 5 8 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.000)
+Workstation 3: 6 7 9 -- W: 3, S: 2, T: 12.000, Rj: 4.000 (idle: 0.333)
+9 workers, 4 saved
+Wall time : 3.878s
+ 
+[FILE: Test-delta\Scholl-tests\Lutz1-0.txt] [RUN: 20]  
+Optimal idleTime = 450.667 (R = 466.667, avgRj = 432.000)
+13 workstations
+Workstation 1: 1 3 5 -- W: 3, S: 1, T: 1330.000, Rj: 443.333 (idle: 23.333)
+Workstation 2: 2 6 8 -- W: 2, S: 1, T: 928.000, Rj: 464.000 (idle: 2.667)
+Workstation 3: 4 -- W: 3, S: 0, T: 1400.000, Rj: 466.667 (idle: 0.000)
+Workstation 4: 7 15 16 -- W: 3, S: 1, T: 1366.000, Rj: 455.333 (idle: 11.333)
+Workstation 5: 9 11 12 -- W: 3, S: 1, T: 1316.000, Rj: 438.667 (idle: 28.000)
+Workstation 6: 10 13 14 -- W: 3, S: 2, T: 1258.000, Rj: 419.333 (idle: 47.333)
+Workstation 7: 17 19 20 -- W: 3, S: 1, T: 1268.000, Rj: 422.667 (idle: 44.000)
+Workstation 8: 18 21 22 -- W: 3, S: 1, T: 1130.000, Rj: 376.667 (idle: 90.000)
+Workstation 9: 23 25 -- W: 2, S: 1, T: 926.000, Rj: 463.000 (idle: 3.667)
+Workstation 10: 24 27 -- W: 2, S: 1, T: 888.000, Rj: 444.000 (idle: 22.667)
+Workstation 11: 26 -- W: 2, S: 0, T: 858.000, Rj: 429.000 (idle: 37.667)
+Workstation 12: 28 29 30 -- W: 3, S: 0, T: 1018.000, Rj: 339.333 (idle: 127.333)
+Workstation 13: 31 32 -- W: 1, S: 1, T: 454.000, Rj: 454.000 (idle: 12.667)
+33 workers, 11 saved
+Wall time : 17.165s
+ 
+[FILE: Test-delta\Scholl-tests\Mansoor-0.txt] [RUN: 20]  
+Optimal idleTime = 2.500 (R = 27.000, avgRj = 26.375)
+4 workstations
+Workstation 1: 1 2 5 -- W: 2, S: 2, T: 52.000, Rj: 26.000 (idle: 1.000)
+Workstation 2: 3 6 -- W: 2, S: 1, T: 53.000, Rj: 26.500 (idle: 0.500)
+Workstation 3: 4 7 9 -- W: 1, S: 2, T: 26.000, Rj: 26.000 (idle: 1.000)
+Workstation 4: 8 10 11 -- W: 2, S: 2, T: 54.000, Rj: 27.000 (idle: 0.000)
+7 workers, 7 saved
+Wall time : 4.245s
+ 
+[FILE: Test-delta\Scholl-tests\Mertens-0.txt] [RUN: 20]  
+Optimal idleTime = 0.167 (R = 3.667, avgRj = 3.611)
+3 workstations
+Workstation 1: 1 2 5 -- W: 3, S: 2, T: 11.000, Rj: 3.667 (idle: 0.000)
+Workstation 2: 3 4 -- W: 2, S: 1, T: 7.000, Rj: 3.500 (idle: 0.167)
+Workstation 3: 6 7 -- W: 3, S: 1, T: 11.000, Rj: 3.667 (idle: 0.000)
+8 workers, 4 saved
+Wall time : 4.078s
+ 
+[FILE: Test-delta\Scholl-tests\Mitchell-0.txt] [RUN: 20]  
+Optimal idleTime = 1.167 (R = 6.000, avgRj = 5.854)
+8 workstations
+Workstation 1: 1 2 3 -- W: 3, S: 1, T: 16.000, Rj: 5.333 (idle: 0.667)
+Workstation 2: 4 5 6 -- W: 3, S: 1, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 3: 7 8 14 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 4: 9 12 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 5: 10 13 -- W: 1, S: 1, T: 6.000, Rj: 6.000 (idle: 0.000)
+Workstation 6: 11 15 16 -- W: 2, S: 1, T: 11.000, Rj: 5.500 (idle: 0.500)
+Workstation 7: 17 19 20 -- W: 3, S: 2, T: 18.000, Rj: 6.000 (idle: 0.000)
+Workstation 8: 18 21 -- W: 2, S: 1, T: 12.000, Rj: 6.000 (idle: 0.000)
+18 workers, 10 saved
+Wall time : 6.259s
+ 
+[FILE: Test-delta\Scholl-tests\Roszieg-0.txt] [RUN: 20]  
+Optimal idleTime = 4.000 (R = 4.667, avgRj = 4.303)
+11 workstations
+Workstation 1: 1 2 -- W: 2, S: 0, T: 7.000, Rj: 3.500 (idle: 1.167)
+Workstation 2: 3 4 -- W: 3, S: 1, T: 14.000, Rj: 4.667 (idle: 0.000)
+Workstation 3: 5 6 -- W: 3, S: 0, T: 13.000, Rj: 4.333 (idle: 0.333)
+Workstation 4: 7 12 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 5: 8 9 -- W: 3, S: 1, T: 12.000, Rj: 4.000 (idle: 0.667)
+Workstation 6: 10 16 22 -- W: 2, S: 2, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 7: 11 13 15 -- W: 3, S: 2, T: 13.000, Rj: 4.333 (idle: 0.333)
+Workstation 8: 14 20 21 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.333)
+Workstation 9: 17 -- W: 3, S: 0, T: 13.000, Rj: 4.333 (idle: 0.333)
+Workstation 10: 18 25 -- W: 2, S: 1, T: 9.000, Rj: 4.500 (idle: 0.167)
+Workstation 11: 19 23 24 -- W: 3, S: 1, T: 13.000, Rj: 4.333 (idle: 0.333)
+29 workers, 10 saved
+Wall time : 13.361s
+ 
+[FILE: Test-delta\Scholl-tests\Sawyer-0.txt] [RUN: 20]  
+Optimal idleTime = 2.500 (R = 12.667, avgRj = 12.439)
+11 workstations
+Workstation 1: 1 2 18 -- W: 2, S: 1, T: 25.000, Rj: 12.500 (idle: 0.167)
+Workstation 2: 3 10 17 -- W: 2, S: 2, T: 25.000, Rj: 12.500 (idle: 0.167)
+Workstation 3: 4 21 24 -- W: 3, S: 1, T: 38.000, Rj: 12.667 (idle: 0.000)
+Workstation 4: 5 11 15 -- W: 2, S: 2, T: 25.000, Rj: 12.500 (idle: 0.167)
+Workstation 5: 6 22 25 -- W: 3, S: 2, T: 37.000, Rj: 12.333 (idle: 0.333)
+Workstation 6: 7 8 9 -- W: 2, S: 2, T: 25.000, Rj: 12.500 (idle: 0.167)
+Workstation 7: 12 13 19 -- W: 3, S: 2, T: 38.000, Rj: 12.667 (idle: 0.000)
+Workstation 8: 14 16 20 -- W: 3, S: 1, T: 38.000, Rj: 12.667 (idle: 0.000)
+Workstation 9: 23 26 -- W: 2, S: 1, T: 25.000, Rj: 12.500 (idle: 0.167)
+Workstation 10: 27 -- W: 2, S: 0, T: 25.000, Rj: 12.500 (idle: 0.167)
+Workstation 11: 28 29 30 -- W: 2, S: 2, T: 23.000, Rj: 11.500 (idle: 1.167)
+26 workers, 16 saved
+Wall time : 11.498s
+ 
