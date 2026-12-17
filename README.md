@@ -10,7 +10,7 @@ The second line is the maximum allowable workers on the line N^{hat}.
 
 The next line is the number Delta (you can ignore this number).
 
-The next M lines describe the tasks, each line contains the task time for a task as the 4th number on the line.
+The next M lines describe the tasks, each line contains the task time for a task as the 4th number on the line. The 1st and 3rd numbers are task number and machine type (used for factory cases). The 2nd string is machine name (used for factory cases). The 5th number can be ignored.
 
 The next line is the number of edges in the precedence graph.
 
